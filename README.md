@@ -4,6 +4,11 @@ Génère une blocklist de domaines publicitaires/tracker à partir de ~60 source
 publiques (Firebog, StevenBlack, AdAway, PolishFiltersTeam, etc.), avec dédup,
 nettoyage et export au format de ton choix.
 
+## Utiliser les listes sans rien installer
+
+Les listes générées chaque nuit sont présentées sur **https://jul1n.github.io/bloqueur/** :
+adresses à copier dans Pi-hole, AdGuard Home ou uBlock Origin, et guide d'installation.
+
 ## Installation
 
 ```bash

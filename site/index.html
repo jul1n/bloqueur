@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloqueur — listes de blocage pub et pisteurs</title>
+<meta name="description" content="Des listes de blocage publicitaire et de pisteurs, agrégées chaque nuit depuis une centaine de sources publiques, prêtes pour Pi-hole, AdGuard Home ou un fichier hosts.">
+<meta name="theme-color" content="#151918">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23247958' stroke-width='4'/%3E%3Cpath d='M7 25 25 7' stroke='%23247958' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#listes">Aller aux listes</a>
+<header>
+  <a class="brand" href="#">bloqueur<span>⊘</span></a>
+  <nav aria-label="Navigation principale">
+    <a href="#listes">Les listes</a>
+    <a href="#installer">Installer</a>
+    <a href="https://github.com/jul1n/bloqueur" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">LISTES DE BLOCAGE · MISES À JOUR CHAQUE NUIT</p>
+    <h1>Moins de pub.<br><em>Moins de pisteurs.</em></h1>
+    <div class="hero-side">
+      <p>Une centaine de listes publiques, réunies, dédoublonnées et nettoyées en une seule.</p>
+      <p class="quiet">Copiez une adresse dans votre bloqueur DNS : il récupérera de lui-même chaque nouvelle version. Rien à installer, rien à relancer.</p>
+      <div class="hero-meta" id="hero-meta" aria-live="polite">
+        <span><strong id="total-domains">…</strong> domaines bloqués</span>
+        <span>Depuis la veille : <strong id="net-diff">…</strong></span>
+        <span>Mise à jour : <strong id="last-update">…</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="listes">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">LES LISTES</p>
+        <h2>Choisissez votre niveau</h2>
+      </div>
+      <p>La liste complète est coupée en deux<br>pour rester sous les limites de GitHub.</p>
+    </div>
+
+    <div class="lists">
+      <article class="list-card" data-file="Liste_A-L.txt" style="--tone:#c5f277">
+        <div class="card-top"><span>Complète · 1 sur 2</span><span>Format hosts</span></div>
+        <h3>Liste A–L</h3>
+        <p>Les domaines qui commencent par un chiffre ou par les lettres A à L.</p>
+        <dl class="stats">
+          <div><dt>Domaines</dt><dd data-stat="domains">…</dd></div>
+          <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
+        </dl>
+        <div class="url-row">
+          <label class="sr" for="url-al">Adresse de la liste A–L</label>
+          <input id="url-al" readonly>
+          <button type="button" class="copy">Copier</button>
+        </div>
+      </article>
+
+      <article class="list-card" data-file="Liste_M-Z.txt" style="--tone:#abd7ff">
+        <div class="card-top"><span>Complète · 2 sur 2</span><span>Format hosts</span></div>
+        <h3>Liste M–Z</h3>
+        <p>La seconde moitié : les domaines qui commencent par les lettres M à Z.</p>
+        <dl class="stats">
+          <div><dt>Domaines</dt><dd data-stat="domains">…</dd></div>
+          <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
+        </dl>
+        <div class="url-row">
+          <label class="sr" for="url-mz">Adresse de la liste M–Z</label>
+          <input id="url-mz" readonly>
+          <button type="button" class="copy">Copier</button>
+        </div>
+      </article>
+
+      <article class="list-card" data-file="LaHousse-Focus.txt" style="--tone:#ffcbaa">
+        <div class="card-top"><span>Légère</span><span>Format AdGuard</span></div>
+        <h3>Focus</h3>
+        <p>Une sélection courte : les noms réellement observés sur mon réseau qui figurent aussi dans les listes publiques.</p>
+        <dl class="stats">
+          <div><dt>Règles</dt><dd data-stat="domains">…</dd></div>
+          <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
+          <div><dt>Usage</dt><dd>Navigateur, appareil modeste</dd></div>
+        </dl>
+        <div class="url-row">
+          <label class="sr" for="url-focus">Adresse de la liste Focus</label>
+          <input id="url-focus" readonly>
+          <button type="button" class="copy">Copier</button>
+        </div>
+      </article>
+    </div>
+    <p class="quiet note">Les deux moitiés vont ensemble : ajoutez A–L <em>et</em> M–Z pour bloquer toute la liste. Chiffres lus en direct dans l’en-tête des fichiers.</p>
+  </section>
+
+  <section id="installer">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">INSTALLER</p>
+        <h2>En trois minutes</h2>
+      </div>
+      <p>Choisissez votre outil.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Outil de blocage">
+      <button role="tab" id="tab-pihole" aria-controls="panel-pihole" aria-selected="true">Pi-hole</button>
+      <button role="tab" id="tab-adguard" aria-controls="panel-adguard" aria-selected="false" tabindex="-1">AdGuard Home</button>
+      <button role="tab" id="tab-ublock" aria-controls="panel-ublock" aria-selected="false" tabindex="-1">uBlock Origin</button>
+      <button role="tab" id="tab-hosts" aria-controls="panel-hosts" aria-selected="false" tabindex="-1">Fichier hosts</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-pihole" aria-labelledby="tab-pihole">
+      <ol>
+        <li>Ouvrez l’interface de Pi-hole, menu <strong>Lists</strong> (ou <strong>Adlists</strong>).</li>
+        <li>Collez l’adresse de la <strong>liste A–L</strong>, ajoutez-la, puis faites de même avec la <strong>liste M–Z</strong>.</li>
+        <li>Menu <strong>Tools → Update Gravity</strong> pour charger les domaines. Pi-hole se mettra ensuite à jour seul chaque semaine.</li>
+      </ol>
+      <p class="quiet">Prévoyez un peu de mémoire : environ cinq millions de domaines, c’est confortable sur un Raspberry Pi 4, plus juste sur un modèle ancien. Sinon, préférez la liste Focus.</p>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-adguard" aria-labelledby="tab-adguard" hidden>
+      <ol>
+        <li>Menu <strong>Filtres → Listes de blocage DNS</strong>, puis <strong>Ajouter une liste de blocage → Ajouter une liste personnalisée</strong>.</li>
+        <li>Collez l’adresse de la <strong>liste A–L</strong> et donnez-lui un nom, puis recommencez avec la <strong>liste M–Z</strong>.</li>
+        <li>La liste <strong>Focus</strong>, au format AdGuard, s’ajoute de la même façon, seule ou en complément.</li>
+      </ol>
+      <p class="quiet">Réglez l’intervalle de mise à jour des filtres sur 24 heures pour suivre les versions de la nuit.</p>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-ublock" aria-labelledby="tab-ublock" hidden>
+      <ol>
+        <li>Ouvrez le tableau de bord de uBlock Origin, onglet <strong>Listes de filtres</strong>.</li>
+        <li>Tout en bas, <strong>Importer…</strong> : collez l’adresse de la <strong>liste Focus</strong>.</li>
+        <li><strong>Appliquer les changements</strong>.</li>
+      </ol>
+      <p class="quiet">Les listes complètes sont trop lourdes pour une extension de navigateur : réservez-les à un bloqueur DNS (Pi-hole, AdGuard Home).</p>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-hosts" aria-labelledby="tab-hosts" hidden>
+      <ol>
+        <li>Téléchargez les deux listes : <a data-download="Liste_A-L.txt" href="#">A–L</a> et <a data-download="Liste_M-Z.txt" href="#">M–Z</a>.</li>
+        <li>Ajoutez leur contenu à la fin de votre fichier hosts : <code>/etc/hosts</code> sous Linux et macOS, <code>C:\Windows\System32\drivers\etc\hosts</code> sous Windows (en administrateur).</li>
+        <li>Recommencez de temps en temps : un fichier hosts ne se met pas à jour tout seul.</li>
+      </ol>
+      <p class="quiet">Un hosts de plusieurs millions de lignes peut ralentir certains systèmes, Windows en particulier. Un bloqueur DNS est plus adapté.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="faq-grid">
+      <div>
+        <h3>D’où viennent les domaines ?</h3>
+        <p>D’une centaine de listes publiques reconnues (Firebog, StevenBlack, AdAway, PolishFiltersTeam…). Un script les télécharge chaque nuit, les nettoie, retire les doublons et les exceptions connues.</p>
+      </div>
+      <div>
+        <h3>Un site ne marche plus ?</h3>
+        <p>Ajoutez son domaine à la liste blanche de votre bloqueur. Si le blocage est une erreur pour tout le monde, <a href="https://github.com/jul1n/bloqueur/issues" target="_blank" rel="noopener">signalez-le sur GitHub ↗</a> : il rejoindra la liste d’exclusions.</p>
+      </div>
+      <div>
+        <h3>Et ma vie privée ?</h3>
+        <p>Cette page ne collecte rien. Votre bloqueur télécharge les listes directement sur GitHub ; les requêtes de vos appareils ne quittent pas votre réseau.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <a class="brand" href="https://cosmics.fr/">cosmics<span>✳</span></a>
+  <p>Bloqueur · un projet libre sous licence MIT</p>
+  <a href="https://github.com/jul1n/bloqueur" target="_blank" rel="noopener">Le code sur GitHub ↗</a>
+</footer>
+</body>
+</html>
