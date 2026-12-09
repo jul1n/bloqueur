@@ -14,12 +14,13 @@ https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/LaHousse-Focus.txt
 - **Contenu** : uniquement les domaines réellement rencontrés et bloqués en production sur AdGuard Home (mode cumulatif), ce qui la garde très compacte (~4 000 règles) comparée aux méga-listes de plusieurs millions d'entrées.
 - **Zéro faux positif** : synchronisée automatiquement chaque jour avec exclusion de toute la liste verte.
 
-## Listes complètes (agrégation de ~60 sources publiques)
+## Liste complète (agrégation de ~60 sources publiques)
 
-Pour un blocage maximal (Firebog, StevenBlack, AdAway, PolishFiltersTeam, etc.), la liste complète est découpée en deux fichiers au format `hosts` (à ajouter ensemble) :
+Pour un blocage maximal (Firebog, StevenBlack, AdAway, PolishFiltersTeam, etc.), désormais réunie en **un seul fichier** au format AdGuard DNS (`||domaine.com^`, sous-domaines redondants dédupliqués) :
 
-- **A–L** : `https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/Liste_A-L.txt`
-- **M–Z** : `https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/Liste_M-Z.txt`
+```text
+https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/Liste.txt
+```
 
 👉 Guide d'installation et statistiques en direct sur **https://jul1n.github.io/bloqueur/**.
 

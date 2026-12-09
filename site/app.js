@@ -20,7 +20,7 @@ const sizes = fetch("https://api.github.com/repos/jul1n/bloqueur/contents/dist")
   .catch(() => ({}));
 
 function headerValue(text, label) {
-  const line = text.split("\n").find((l) => l.startsWith("# " + label));
+  const line = text.split("\n").find((l) => l.startsWith("# " + label) || l.startsWith("! " + label));
   return line ? line.slice(line.indexOf(":") + 1).trim() : null;
 }
 

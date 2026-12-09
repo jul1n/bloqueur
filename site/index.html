@@ -41,7 +41,7 @@
         <p class="eyebrow">LES LISTES</p>
         <h2>Choisissez votre niveau</h2>
       </div>
-      <p>La liste complète est coupée en deux<br>pour rester sous les limites de GitHub.</p>
+      <p>Deux listes au format AdGuard DNS (<code>||domaine^</code>),<br>prêtes à coller en une seule URL.</p>
     </div>
 
     <div class="lists">
@@ -61,37 +61,23 @@
         </div>
       </article>
 
-      <article class="list-card" data-file="Liste_A-L.txt" style="--tone:#c5f277">
-        <div class="card-top"><span>Complète · 1 sur 2</span><span>Format hosts</span></div>
-        <h3>Liste A–L</h3>
-        <p>Les domaines qui commencent par un chiffre ou par les lettres A à L.</p>
+      <article class="list-card" data-file="Liste.txt" style="--tone:#abd7ff">
+        <div class="card-top"><span>Complète · 1 fichier</span><span>Format AdGuard</span></div>
+        <h3>Liste complète</h3>
+        <p>L’agrégation de ~60 listes publiques en un seul fichier, avec déduplication des sous-domaines redondants pour un blocage maximal.</p>
         <dl class="stats">
-          <div><dt>Domaines</dt><dd data-stat="domains">…</dd></div>
+          <div><dt>Règles</dt><dd data-stat="domains">…</dd></div>
           <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
+          <div><dt>Usage</dt><dd>Blocage maximal</dd></div>
         </dl>
         <div class="url-row">
-          <label class="sr" for="url-al">Adresse de la liste A–L</label>
-          <input id="url-al" readonly>
-          <button type="button" class="copy">Copier</button>
-        </div>
-      </article>
-
-      <article class="list-card" data-file="Liste_M-Z.txt" style="--tone:#abd7ff">
-        <div class="card-top"><span>Complète · 2 sur 2</span><span>Format hosts</span></div>
-        <h3>Liste M–Z</h3>
-        <p>La seconde moitié : les domaines qui commencent par les lettres M à Z.</p>
-        <dl class="stats">
-          <div><dt>Domaines</dt><dd data-stat="domains">…</dd></div>
-          <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
-        </dl>
-        <div class="url-row">
-          <label class="sr" for="url-mz">Adresse de la liste M–Z</label>
-          <input id="url-mz" readonly>
+          <label class="sr" for="url-full">Adresse de la liste complète</label>
+          <input id="url-full" readonly>
           <button type="button" class="copy">Copier</button>
         </div>
       </article>
     </div>
-    <p class="quiet note"><strong>LaHousse Focus</strong> suffit dans la plupart des cas. Pour un blocage maximal, ajoutez A–L <em>et</em> M–Z ensemble. Chiffres lus en direct dans les fichiers.</p>
+    <p class="quiet note"><strong>LaHousse Focus</strong> suffit dans la plupart des cas. Pour un blocage maximal, utilisez la <strong>Liste complète</strong> (un seul fichier). Chiffres lus en direct dans les fichiers.</p>
   </section>
 
   <section id="installer">
@@ -139,7 +125,7 @@
 
     <div class="panel" role="tabpanel" id="panel-hosts" aria-labelledby="tab-hosts" hidden>
       <ol>
-        <li>Téléchargez les deux listes : <a data-download="Liste_A-L.txt" href="#">A–L</a> et <a data-download="Liste_M-Z.txt" href="#">M–Z</a>.</li>
+        <li>Téléchargez la liste : <a data-download="LaHousse-Focus.txt" href="#">LaHousse Focus</a> (recommandée) ou <a data-download="Liste.txt" href="#">Liste complète</a>.</li>
         <li>Ajoutez leur contenu à la fin de votre fichier hosts : <code>/etc/hosts</code> sous Linux et macOS, <code>C:\Windows\System32\drivers\etc\hosts</code> sous Windows (en administrateur).</li>
         <li>Recommencez de temps en temps : un fichier hosts ne se met pas à jour tout seul.</li>
       </ol>

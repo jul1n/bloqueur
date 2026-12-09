@@ -401,8 +401,24 @@ def download_and_extract(urls: list[str], workers: int, cache_dir: Path | None, 
     return sources_content, per_source_domains, progress.counts
 
 
+def collapse_subdomains(domains: set[str]) -> set[str]:
+    """Supprime les sous-domaines deja couverts par un domaine parent bloque
+    (utile pour le format AdGuard ||domaine.com^ qui bloque aussi tous les sous-domaines)."""
+    collapsed: set[str] = set()
+    for d in domains:
+        parts = d.split(".")
+        covered = False
+        for i in range(1, len(parts) - 1):
+            if ".".join(parts[i:]) in domains:
+                covered = True
+                break
+        if not covered:
+            collapsed.add(d)
+    return collapsed
+
+
 def build_blocklist(per_source_domains: dict[str, set[str]], extra_domains: list[str],
-                     excluded: set[str]) -> tuple[list[str], dict[str, int]]:
+                     excluded: set[str], *, collapse: bool = False) -> tuple[list[str], dict[str, int]]:
     per_source_counts = {url: len(domains) for url, domains in per_source_domains.items()}
     all_domains: set[str] = set()
     for domains in per_source_domains.values():
@@ -411,6 +427,11 @@ def build_blocklist(per_source_domains: dict[str, set[str]], extra_domains: list
     before = len(all_domains)
     all_domains |= {d.lower() for d in extra_domains}
     all_domains = {d for d in all_domains if not is_excluded(d, excluded)}
+    if collapse:
+        before_collapse = len(all_domains)
+        all_domains = collapse_subdomains(all_domains)
+        log.debug("dedup sous-domaines : %d -> %d (-%d)",
+                  before_collapse, len(all_domains), before_collapse - len(all_domains))
     log.debug("domaines uniques : %d (+ %d manuels, avant exclusion : %d)",
               len(all_domains), len(extra_domains), before)
     return sorted(all_domains), per_source_counts
@@ -461,6 +482,9 @@ def _snapshot_path(output: Path) -> Path:
 def load_previous_domains(output: Path) -> set[str] | None:
     """Domaines du run précédent (snapshot texte simple à côté de la sortie),
     pour calculer un diff (+ajoutés / -retirés) sans dépendance externe."""
+    snap = _snapshot_path(output)
+    if snap.exists():
+        return set(snap.read_text(encoding="utf-8", errors="ignore").split())
     snap_al = output.parent / f"{output.stem}_A-L{output.suffix}.prev"
     snap_mz = output.parent / f"{output.stem}_M-Z{output.suffix}.prev"
     if snap_al.exists() or snap_mz.exists():
@@ -486,22 +510,20 @@ def compute_diff(domains: list[str], previous: set[str] | None) -> dict | None:
 
 
 def build_header(*, sources_total: int, ok: int, cache: int, dead: int,
-                  domain_count: int, diff: dict | None, homepage: str | None) -> str:
-    """En-tête en commentaires (#), ignoré par tous les parseurs hosts/plain
-    (Pi-hole, AdGuard Home, /etc/hosts). Auto-descriptif : quelqu'un qui tombe
-    sur ce fichier sans contexte (toi dans 6 mois, ou un collègue) voit tout
-    de suite d'où il vient, quand il a été généré, et s'il est à jour."""
-    diff_line = f"# Évolution vs run précédent : +{diff['added']} / -{diff['removed']}" if diff \
-        else "# Évolution vs run précédent : premier run"
+                  domain_count: int, diff: dict | None, homepage: str | None,
+                  comment: str = "#") -> str:
+    """En-tête auto-descriptif en commentaires (# ou ! selon le format)."""
+    diff_line = f"{comment} Évolution vs run précédent : +{diff['added']} / -{diff['removed']}" if diff \
+        else f"{comment} Évolution vs run précédent : premier run"
     lines = [
-        "# Title: bloqueur — blocklist pub/tracker agrégée",
-        f"# Homepage: {homepage}" if homepage else None,
-        f"# Généré le : {dt.datetime.now().isoformat(timespec='seconds')}",
-        f"# Sources : {sources_total} ({ok} OK, {cache} en cache, {dead} mortes)",
-        f"# Domaines : {domain_count}",
+        f"{comment} Title: bloqueur — blocklist pub/tracker agrégée",
+        f"{comment} Homepage: {homepage}" if homepage else None,
+        f"{comment} Généré le : {dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec='seconds')}",
+        f"{comment} Sources : {sources_total} ({ok} OK, {cache} en cache, {dead} mortes)",
+        f"{comment} Domaines : {domain_count}",
         diff_line,
-        "# Généré par bloqueur.py — https://github.com/jul1n/bloqueur",
-        "#",
+        f"{comment} Généré par bloqueur.py — https://github.com/jul1n/bloqueur",
+        f"{comment}",
     ]
     return "\n".join(l for l in lines if l is not None) + "\n"
 
@@ -511,6 +533,10 @@ def write_output(domains: list[str], output: Path, fmt: str, *,
                   diff: dict | None = None, header: str | None = None) -> None:
     if fmt == "hosts":
         content = "\n".join(f"0.0.0.0 {d}" for d in domains) + "\n"
+        if header:
+            content = header + content
+    elif fmt == "adguard":
+        content = "\n".join(f"||{d}^" for d in domains) + "\n"
         if header:
             content = header + content
     elif fmt == "json":
@@ -551,7 +577,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--extra", type=Path, default=DEFAULT_EXTRA_FILE, help="fichier de domaines à ajouter manuellement")
     p.add_argument("--exclude", type=Path, default=DEFAULT_EXCLUDE_FILE, help="fichier de domaines à exclure (optionnel)")
     p.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="fichier de sortie")
-    p.add_argument("--format", choices=["plain", "hosts", "json"], default="plain", help="format de sortie")
+    p.add_argument("--format", choices=["plain", "hosts", "adguard", "json"], default="plain", help="format de sortie")
+    p.add_argument("--collapse-subdomains", action="store_true", help="supprime les sous-domaines couverts par un parent (actif auto en format adguard)")
     p.add_argument("--workers", type=int, default=MAX_WORKERS, help="téléchargements en parallèle")
     p.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE_DIR,
                    help="dossier de cache HTTP (ETag/Last-Modified) pour éviter de retélécharger l'inchangé")
@@ -588,7 +615,7 @@ def main(argv: list[str] | None = None) -> int:
     cache_dir = None if args.no_cache else args.cache_dir
     sources_content, per_source_domains, counts = download_and_extract(
         urls, workers=args.workers, cache_dir=cache_dir, verbose=args.verbose)
-    domains, per_source_counts = build_blocklist(per_source_domains, extra_domains, excluded)
+    domains, per_source_counts = build_blocklist(per_source_domains, extra_domains, excluded, collapse=(args.collapse_subdomains or args.format == "adguard"))
 
     if args.audit:
         audit_sources(urls, sources_content, per_source_counts)
@@ -601,20 +628,16 @@ def main(argv: list[str] | None = None) -> int:
     dead = counts.get("echec", 0)
     dead_pct = 100 * dead / len(urls) if urls else 0
 
-    domains_al = [d for d in domains if d and d[0] in "abcdefghijkl"]
-    domains_mz = [d for d in domains if d and d[0] not in "abcdefghijkl"]
-
-    for suffix, sub_domains in [("_A-L", domains_al), ("_M-Z", domains_mz)]:
-        sub_output = args.output.parent / f"{args.output.stem}{suffix}{args.output.suffix}"
-        header = None
-        if not args.no_header:
-            header = build_header(
-                sources_total=len(urls), ok=len(urls) - dead, cache=counts.get("cache", 0),
-                dead=dead, domain_count=len(sub_domains), diff=diff, homepage=args.homepage or None,
-            )
-        write_output(sub_domains, sub_output, args.format, per_source_counts=per_source_counts,
-                     diff=diff, header=header)
-        save_snapshot(sub_output, sub_domains)
+    header = None
+    if not args.no_header:
+        header = build_header(
+            sources_total=len(urls), ok=len(urls) - dead, cache=counts.get("cache", 0),
+            dead=dead, domain_count=len(domains), diff=diff, homepage=args.homepage or None,
+            comment="!" if args.format == "adguard" else "#",
+        )
+    write_output(domains, args.output, args.format, per_source_counts=per_source_counts,
+                 diff=diff, header=header)
+    save_snapshot(args.output, domains)
 
     if not args.no_archive:
         archive_run([args.sources, args.extra] + ([args.exclude] if args.exclude else []))
