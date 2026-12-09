@@ -32,6 +32,8 @@ h2{font-size:clamp(30px,3.5vw,46px);letter-spacing:-.045em;line-height:1.15;marg
 
 .lists{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .list-card{background:#fff;border:1px solid #d5d7cc;border-top:6px solid var(--tone);border-radius:8px;padding:24px 24px 22px;display:flex;flex-direction:column}
+.list-card.featured{border-color:#247958;box-shadow:0 8px 28px rgba(36,121,88,.1)}
+.badge{color:#247958}
 .card-top{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#5b625d}
 .list-card h3{font-size:30px;letter-spacing:-.04em;margin:14px 0 6px}
 .list-card>p{margin:0 0 18px;font-size:15px;color:#3b413d}

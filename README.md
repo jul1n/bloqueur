@@ -1,13 +1,27 @@
 # bloqueur
 
-Génère une blocklist de domaines publicitaires/tracker à partir de ~60 sources
-publiques (Firebog, StevenBlack, AdAway, PolishFiltersTeam, etc.), avec dédup,
-nettoyage et export au format de ton choix.
+Listes de blocage DNS (publicités & pisteurs), prêtes à l'emploi pour **AdGuard Home**, **Pi-hole** ou **uBlock Origin**, présentées sur **https://jul1n.github.io/bloqueur/**.
 
-## Utiliser les listes sans rien installer
+## ⭐ Liste recommandée : LaHousse Focus
 
-Les listes générées chaque nuit sont présentées sur **https://jul1n.github.io/bloqueur/** :
-adresses à copier dans Pi-hole, AdGuard Home ou uBlock Origin, et guide d'installation.
+La liste principale à utiliser au quotidien — **légère, rapide et sans faux positifs** :
+
+```text
+https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/LaHousse-Focus.txt
+```
+
+- **Format** : AdGuard DNS (`||domaine.com^`)
+- **Contenu** : uniquement les domaines réellement rencontrés et bloqués en production sur AdGuard Home (mode cumulatif), ce qui la garde très compacte (~4 000 règles) comparée aux méga-listes de plusieurs millions d'entrées.
+- **Zéro faux positif** : synchronisée automatiquement chaque jour avec exclusion de toute la liste verte.
+
+## Listes complètes (agrégation de ~60 sources publiques)
+
+Pour un blocage maximal (Firebog, StevenBlack, AdAway, PolishFiltersTeam, etc.), la liste complète est découpée en deux fichiers au format `hosts` (à ajouter ensemble) :
+
+- **A–L** : `https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/Liste_A-L.txt`
+- **M–Z** : `https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/Liste_M-Z.txt`
+
+👉 Guide d'installation et statistiques en direct sur **https://jul1n.github.io/bloqueur/**.
 
 ## Installation
 
@@ -181,7 +195,7 @@ aussi un déclenchement manuel depuis l'onglet Actions) :
 Une fois en place, il suffit de pointer AdGuard Home vers l'URL brute :
 
 ```
-https://raw.githubusercontent.com/jul1n/bloqueur/main/dist/Liste.txt
+https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/LaHousse-Focus.txt
 ```
 
 exactement comme pour HaGeZi ou OISD — plus besoin de relancer le script à
