@@ -426,7 +426,9 @@ def build_blocklist(per_source_domains: dict[str, set[str]], extra_domains: list
 
     before = len(all_domains)
     all_domains |= {d.lower() for d in extra_domains}
-    all_domains = {d for d in all_domains if not is_excluded(d, excluded)}
+    exact_file = HERE / "config" / "exclude-exact.txt"
+    excluded_exact = {d.lower() for d in load_list(exact_file)} if exact_file.exists() else set()
+    all_domains = {d for d in all_domains if d not in excluded_exact and not is_excluded(d, excluded)}
     if collapse:
         before_collapse = len(all_domains)
         all_domains = collapse_subdomains(all_domains)

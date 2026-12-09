@@ -1,0 +1,22 @@
+# exclude-exact.txt — domaines racines protégés en correspondance exacte uniquement.
+# Empêche ||domaine.com^ de bloquer tout le service, tout en laissant les sous-domaines
+# de pub/tracking (ex: s.youtube.com, events.data.microsoft.com) bloqués.
+amazon.com
+apple.com
+deezer.com
+facebook.be
+facebook.com
+facebook.fr
+facebook.net
+free.fr
+instagram.com
+linkedin.com
+live.com
+live.fr
+m.youtube.com
+microsoft.com
+tiktok.com
+twitter.com
+whatsapp.com
+www.youtube.com
+youtube.com

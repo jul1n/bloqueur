@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
 ! Updated: 2026-12-09T22:23:16Z
-! Rules: 4020
+! Rules: 4019
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -3477,7 +3477,6 @@
 ||m.batch.com^
 ||m.stripe.network^
 ||m.vzbl.eu^
-||m.youtube.com^
 ||m365cdn.nel.measure.office.net^
 ||mads.amazon-adsystem.com^
 ||mads.amazon.com^

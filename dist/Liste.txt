@@ -1,7 +1,7 @@
 ! Title: bloqueur — blocklist pub/tracker agrégée
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Généré le : 2026-12-09T22:44:12
-! Domaines : 3983446
+! Domaines : 3983428
 ! Évolution vs run précédent : +0 / -0
 ! Généré par bloqueur.py — https://github.com/jul1n/bloqueur
 !
@@ -426988,7 +426988,6 @@
 ||amazon.co.uk.security-check.ga^
 ||amazon.co.uk.xkjw.ru^
 ||amazon.coins-swap.io^
-||amazon.com^
 ||amazon.com-apps-verify-account-update-information.csinfoip.org^
 ||amazon.com-system-1a.cfd^
 ||amazon.com-system-8s.cfd^
@@ -509103,7 +509102,6 @@
 ||apple.co.k.charnobls.com^
 ||apple.co.mw^
 ||apple.cocode.shop^
-||apple.com^
 ||apple.com--------scanner.bid^
 ||apple.com------support.host^
 ||apple.com-----scanner.club^
@@ -781740,7 +781738,6 @@
 ||brshops28.shop^
 ||brshops31.shop^
 ||brshu.com^
-||brsimg.com^
 ||brsinc.net^
 ||brsjbnswtofeak.net^
 ||brsjk.cn^
@@ -1140192,7 +1140189,6 @@
 ||deeze.fr^
 ||deezen.com^
 ||deezer-france.com^
-||deezer.com^
 ||deezerpremiumplusfree.com^
 ||deezinatextile.com^
 ||deeznutsinyomouthhahahalol.com^
@@ -1375947,7 +1375943,6 @@
 ||facebook.autherization.com^
 ||facebook.axalingua.com^
 ||facebook.bazar.cm^
-||facebook.be^
 ||facebook.bebashangat.ml^
 ||facebook.beritanasional.eu.org^
 ||facebook.bi^
@@ -1375967,7 +1375962,6 @@
 ||facebook.cm^
 ||facebook.co.it^
 ||facebook.co.statmemory.com^
-||facebook.com^
 ||facebook.com-------mobile---read---new--terms--224874725.peraltek.com^
 ||facebook.com-------mobile---read---new--terms--340590087.peraltek.com^
 ||facebook.com-------validate----credentials----new-tos--19182121.enkaemlak.com^
@@ -1376024,7 +1376018,6 @@
 ||facebook.etnise.men^
 ||facebook.fasting.tk^
 ||facebook.femalabel.com^
-||facebook.fr^
 ||facebook.free-hotspot.online^
 ||facebook.friendlogin.npscience.com^
 ||facebook.fun-masti.net^
@@ -1376075,7 +1376068,6 @@
 ||facebook.motalaco.com^
 ||facebook.mumbaiairlines.com^
 ||facebook.mx^
-||facebook.net^
 ||facebook.net.tw^
 ||facebook.ng^
 ||facebook.ninjascrapers.com^
@@ -1470565,7 +1470557,6 @@
 ||free.dramakorea.asia^
 ||free.extrabuttons.pw^
 ||free.flightradar24.com^
-||free.fr^
 ||free.gaymaintube.com^
 ||free.goingto.site^
 ||free.hostdepartment.com^
@@ -1829190,7 +1829181,6 @@
 ||instagram.callidoralk.com^
 ||instagram.cm^
 ||instagram.co.mw^
-||instagram.com^
 ||instagram.com.account.login.security.yesil.xyz^
 ||instagram.com.im^
 ||instagram.com.mw^
@@ -2109372,7 +2109362,6 @@
 ||linkedin.ben.org.uk^
 ||linkedin.bz^
 ||linkedin.cam^
-||linkedin.com^
 ||linkedin.com.be.login.submit.request.type.usersupportminlinkedin.belgium.amea.net.au^
 ||linkedin.com.login.secure.message.linkedin.yayithequeen.com^
 ||linkedin.dev^
@@ -2117688,7 +2117677,6 @@
 ||live.cbayrkzp.living^
 ||live.chatterbate.net^
 ||live.chuney.shop^
-||live.com^
 ||live.com.cm^
 ||live.comunicaciones.jetstereo.com^
 ||live.confermra.vip^
@@ -2117709,7 +2117697,6 @@
 ||live.faralloncapitalgroup.investments^
 ||live.fly^
 ||live.forsale^
-||live.fr^
 ||live.gabber.studio^
 ||live.gameonline24.com^
 ||live.gebenna.com^
@@ -2309653,7 +2309640,6 @@
 ||microsoft.cloud^
 ||microsoft.cn^
 ||microsoft.co.za^
-||microsoft.com^
 ||microsoft.com-it2-dye1.premi-fedelta-degli-utenti.us^
 ||microsoft.com-m-de-roe9.gewahlten-glucklichen-sieger-heute.bid^
 ||microsoft.com-msoft52.info^
@@ -3435098,7 +3435084,6 @@
 ||tiktok.cat^
 ||tiktok.channel^
 ||tiktok.cloud^
-||tiktok.com^
 ||tiktok.cz^
 ||tiktok.dny6j.sbs^
 ||tiktok.do^
@@ -3531814,7 +3531799,6 @@
 ||twitter.city^
 ||twitter.cl^
 ||twitter.cm^
-||twitter.com^
 ||twitter.com-https.co^
 ||twitter.countoon.com^
 ||twitter.crtcostruzionisrl.com^
@@ -3751562,7 +3751546,6 @@
 ||whatsapp.cm^
 ||whatsapp.co.mw^
 ||whatsapp.codevalidation.accountexpired.creativesurgeon.com^
-||whatsapp.com^
 ||whatsapp.com.areospolis.gr^
 ||whatsapp.com.confirm-online.today^
 ||whatsapp.com.klaustherkildsen-advokatfirma.dk^
@@ -3919823,7 +3919806,6 @@
 ||youtube.charlesp.dev^
 ||youtube.clone.leoscuisine.com^
 ||youtube.co.mw^
-||youtube.com^
 ||youtube.com.mw^
 ||youtube.gr.live^
 ||youtube.local^
