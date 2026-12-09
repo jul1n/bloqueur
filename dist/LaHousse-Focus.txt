@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
 ! Updated: 2026-12-09T22:23:16Z
-! Rules: 4026
+! Rules: 4020
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2114,7 +2114,6 @@
 ||app.usercentrics.eu^
 ||appcfg.v.qq.com^
 ||appdownload.alicdn.com^
-||apple.com^
 ||applets.ebxcdn.com^
 ||applog.uc.cn^
 ||apps.sascdn.com^
@@ -2357,7 +2356,6 @@
 ||c.bing.com^
 ||c.msn.com^
 ||c.seloger.com^
-||c0012.brsimg.com^
 ||c025798a-dnsotls-ds.metric.gstatic.com^
 ||c03d4b12-dnsotls-ds.metric.gstatic.com^
 ||c03eb8df-dnsotls-ds.metric.gstatic.com^
@@ -3453,7 +3451,6 @@
 ||li.protechts.net^
 ||libra32-normal-no1a.tiktokv.eu^
 ||link.energiemutuelle.fr^
-||linkedin.com^
 ||linkedin.sc.omtrdc.net^
 ||list-unsubscribe.eservice.emarsys.net^
 ||live.icecat.biz^
@@ -3959,7 +3956,6 @@
 ||wetfs.global-1.telemetry.insights.video.a2z.com^
 ||wetfs.global-2.telemetry.insights.video.a2z.com^
 ||wetfs.global-3.telemetry.insights.video.a2z.com^
-||whatsapp.com^
 ||whoami.akamai.net^
 ||widget.freshworks.com^
 ||widget.trustpilot.com^
@@ -4005,7 +4001,6 @@
 ||www.srmdata-eur.com^
 ||www.ultimedia.com^
 ||www.youtube-nocookie.com^
-||www.youtube.com^
 ||wzzn.vie-publique.fr^
 ||x.bidswitch.net^
 ||x6tm4.mjt.lu^
@@ -4018,7 +4013,6 @@
 ||y3r710.r.eu-west-1.awstrack.me^
 ||ynuf.aliapp.org^
 ||yomisurshopify.activehosted.com^
-||youtube.com^
 ||youtube.googleapis.com^
 ||youtubei.googleapis.com^
 ||z-m-gateway.facebook.com^
