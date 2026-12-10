@@ -9,6 +9,8 @@ facebook.com
 facebook.fr
 facebook.net
 free.fr
+google.com
+gstatic.com
 instagram.com
 linkedin.com
 live.com
@@ -18,5 +20,6 @@ microsoft.com
 tiktok.com
 twitter.com
 whatsapp.com
+www.google.com
 www.youtube.com
 youtube.com

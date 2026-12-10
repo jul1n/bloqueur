@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-10T05:30:20Z
-! Rules: 4028
+! Updated: 2026-12-10T10:58:57Z
+! Rules: 4002
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2055,7 +2055,6 @@
 ||analytics.urban-vpn.com^
 ||analytics.webanalytics.op.europa.eu^
 ||android-context-data.googleapis.com^
-||android-safebrowsing.google.com^
 ||api-analytics-de.zepp.com^
 ||api-glb-aeus2a.smoot.apple.com^
 ||api-glb-aeus2b.smoot.apple.com^
@@ -2626,13 +2625,11 @@
 ||connectivity-test.cloud.microsoft^
 ||connectivity-test.static.microsoft^
 ||connectivity-test.usercontent.microsoft^
-||connectivitycheck.gstatic.com^
 ||consent-api.service.consent.usercentrics.eu^
 ||consent.cookiebot.com^
 ||consent.cookiefirst.com^
 ||consent.trustarc.com^
 ||consent.truste.com^
-||consent.youtube.com^
 ||consentcdn.cookiebot.com^
 ||content.9gtb.com^
 ||content.connexion.mabanque.bnpparibas^
@@ -2865,7 +2862,6 @@
 ||dns-tunnel-check.googlezip.net^
 ||dns.alidns.com^
 ||dns.google^
-||dns.google.com^
 ||dns.wechat.com^
 ||doh.dns.apple.com^
 ||dorangesource.alicdn.com^
@@ -3095,12 +3091,6 @@
 ||email.support.puurefilters.com^
 ||embed.altmetric.com^
 ||en.yts-official.biz^
-||encrypted-tbn0.gstatic.com^
-||encrypted-tbn1.gstatic.com^
-||encrypted-tbn2.gstatic.com^
-||encrypted-tbn3.gstatic.com^
-||encrypted-vtbn0.gstatic.com^
-||encrypted-vtbn1.gstatic.com^
 ||enduser.adsrvr.org^
 ||enterprise-eudb.activity.windows.com^
 ||entitlement.diagnostics-eudb.office.com^
@@ -3388,7 +3378,6 @@
 ||gs-loc-new.ls-apple.com.akadns.net^
 ||gs-loc.apple.com^
 ||gsp10-ssl.apple.com^
-||gstatic.com^
 ||guidedlearning.oracle.com^
 ||gum.criteo.com^
 ||gypfdjupwdigr.website^
@@ -3419,7 +3408,6 @@
 ||image2.pubmatic.com^
 ||images.mailperformance.com^
 ||imasdk.googleapis.com^
-||img.youtube.com^
 ||in.appcenter.ms^
 ||incidents.diagnostics-eudb.office.com^
 ||incoming.telemetry.mozilla.org^
@@ -3438,7 +3426,6 @@
 ||j4rjghj9.r.us-west-2.awstrack.me^
 ||jcmm.service-public.fr^
 ||jenson.api.swiftkey.com^
-||jnn-pa.googleapis.com^
 ||js-agent.newrelic.com^
 ||js-tag.zemanta.com^
 ||js.adsrvr.org^
@@ -3490,7 +3477,6 @@
 ||mads.amazon.com^
 ||mail-ads.google.com^
 ||maps.a.forceusercontent.com^
-||maps.gstatic.com^
 ||marketingmania.activehosted.com^
 ||mask-h2.icloud.com^
 ||mask.icloud.com^
@@ -3704,7 +3690,6 @@
 ||rpc.idfm.screeb.app^
 ||rr2---sn-25glenes.c.2mdn.net^
 ||rr2---sn-2o25g5-5h.c.2mdn.net^
-||rr4---sn-4g5ednsy.googlevideo.com^
 ||rs-static.doctolib.com^
 ||rt.applovin.com^
 ||rt.applvn.com^
@@ -3730,9 +3715,6 @@
 ||s1.2mdn.net^
 ||s2s.adjust.com^
 ||s3.map.gtimg.com^
-||safebrowsing.google.com^
-||safebrowsing.googleapis.com^
-||sb-ssl.google.com^
 ||sb.scorecardresearch.com^
 ||sc-static.net^
 ||scone-pa.clients6.google.com^
@@ -3838,10 +3820,6 @@
 ||t.paypal.com^
 ||t.saswata.cc^
 ||t.screeb.app^
-||t0.gstatic.com^
-||t1.gstatic.com^
-||t2.gstatic.com^
-||t3.gstatic.com^
 ||tag.aticdn.net^
 ||tag.beyable.com^
 ||tags.creativecdn.com^
@@ -3998,7 +3976,6 @@
 ||www.econda-monitor.de^
 ||www.fbsbx.com^
 ||www.google-analytics.com^
-||www.google.com^
 ||www.googleoptimize.com^
 ||www.googletagmanager.com^
 ||www.googletagservices.com^
@@ -4008,7 +3985,6 @@
 ||www.podtrac.com^
 ||www.srmdata-eur.com^
 ||www.ultimedia.com^
-||www.youtube-nocookie.com^
 ||wzzn.vie-publique.fr^
 ||x.bidswitch.net^
 ||x6tm4.mjt.lu^
@@ -4021,8 +3997,6 @@
 ||y3r710.r.eu-west-1.awstrack.me^
 ||ynuf.aliapp.org^
 ||yomisurshopify.activehosted.com^
-||youtube.googleapis.com^
-||youtubei.googleapis.com^
 ||z-m-gateway.facebook.com^
 ||z-m-static.xx.fbcdn.net^
 ||z-p42-static.cdninstagram.com^
