@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-09T22:23:16Z
-! Rules: 4019
+! Updated: 2026-12-10T05:30:20Z
+! Rules: 4028
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -69,6 +69,7 @@
 ||050857ae-dnsotls-ds.metric.gstatic.com^
 ||050cc704-dnsotls-ds.metric.gstatic.com^
 ||05410fb7-dnsotls-ds.metric.gstatic.com^
+||0551bac4-dnsotls-ds.metric.gstatic.com^
 ||055d77d4-dnsotls-ds.metric.gstatic.com^
 ||056f4a38-dnsotls-ds.metric.gstatic.com^
 ||0573356d-dnsotls-ds.metric.gstatic.com^
@@ -189,6 +190,7 @@
 ||0fa7abee-dnsotls-ds.metric.gstatic.com^
 ||0fae5103-dnsotls-ds.metric.gstatic.com^
 ||0fcb578e-dnsotls-ds.metric.gstatic.com^
+||1.connectivity-test.static.microsoft^
 ||1.datadog.pool.ntp.org^
 ||10017533-dnsotls-ds.metric.gstatic.com^
 ||100f2774-dnsotls-ds.metric.gstatic.com^
@@ -358,7 +360,9 @@
 ||1f627e01-dnsotls-ds.metric.gstatic.com^
 ||1f93149335cb468a95d19d97017f1bdd.fp.measure.office.com^
 ||1fa2208d-dnsotls-ds.metric.gstatic.com^
+||1fd7d459-dnsotls-ds.metric.gstatic.com^
 ||1fe04ea9-dnsotls-ds.metric.gstatic.com^
+||2.connectivity-test.static.microsoft^
 ||2.datadog.pool.ntp.org^
 ||20025a59-dnsotls-ds.metric.gstatic.com^
 ||201058b1-dnsotls-ds.metric.gstatic.com^
@@ -2628,6 +2632,7 @@
 ||consent.cookiefirst.com^
 ||consent.trustarc.com^
 ||consent.truste.com^
+||consent.youtube.com^
 ||consentcdn.cookiebot.com^
 ||content.9gtb.com^
 ||content.connexion.mabanque.bnpparibas^
@@ -2851,6 +2856,7 @@
 ||dfca8bfd-dnsotls-ds.metric.gstatic.com^
 ||dfce5519-dnsotls-ds.metric.gstatic.com^
 ||dfjiiec.r.af.d.sendibt2.com^
+||disneyplus.bn5x.net^
 ||disqus.com^
 ||dit.whatsapp.net^
 ||dj1.baidu.com^
@@ -3313,6 +3319,7 @@
 ||feedly.com^
 ||fefe0bad-dnsotls-ds.metric.gstatic.com^
 ||ff001877-dnsotls-ds.metric.gstatic.com^
+||ff0a9e32-dnsotls-ds.metric.gstatic.com^
 ||ff0ce0a1-dnsotls-ds.metric.gstatic.com^
 ||ff139d5a-dnsotls-ds.metric.gstatic.com^
 ||ff3b68d8-dnsotls-ds.metric.gstatic.com^
@@ -3412,6 +3419,7 @@
 ||image2.pubmatic.com^
 ||images.mailperformance.com^
 ||imasdk.googleapis.com^
+||img.youtube.com^
 ||in.appcenter.ms^
 ||incidents.diagnostics-eudb.office.com^
 ||incoming.telemetry.mozilla.org^
@@ -3888,6 +3896,7 @@
 ||try.abtasty.com^
 ||ts.eset.com^
 ||tunnel.googlezip.net^
+||tv.apple.com^
 ||tyrion.viafoura.co^
 ||tzm.protechts.net^
 ||u21017604.ct.sendgrid.net^
