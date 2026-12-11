@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-10T10:58:57Z
-! Rules: 4002
+! Updated: 2026-12-11T05:30:24Z
+! Rules: 4019
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -542,6 +542,7 @@
 ||2f69c6b1cef84938ae6fef8549d900b9.fp.measure.office.com^
 ||2f9ad5d1-dnsotls-ds.metric.gstatic.com^
 ||2fde5949-dnsotls-ds.metric.gstatic.com^
+||3.connectivity-test.static.microsoft^
 ||3.datadog.pool.ntp.org^
 ||302b8b17-dnsotls-ds.metric.gstatic.com^
 ||30372d33-dnsotls-ds.metric.gstatic.com^
@@ -1964,6 +1965,7 @@
 ||acbf3bba-dnsotls-ds.metric.gstatic.com^
 ||accc61b5-dnsotls-ds.metric.gstatic.com^
 ||access-point.cloudmessaging.edge.microsoft.com^
+||accounts.doubleclick.net^
 ||accounts.meta.com^
 ||acctcdn.msauth.net^
 ||acctcdnmsftuswe2.azureedge.net^
@@ -2041,6 +2043,8 @@
 ||aks-prod-switzerlandnorth.access-point.cloudmessaging.edge.microsoft.com^
 ||aks-prod-westeurope.access-point.cloudmessaging.edge.microsoft.com^
 ||alb.reddit.com^
+||altushost-bul.dl.sourceforge.net^
+||altushost-swe.dl.sourceforge.net^
 ||amdb.alice.licelus.com^
 ||amdc-sibling.alipay.com.cn^
 ||amdc.alipay.com^
@@ -2058,6 +2062,7 @@
 ||api-analytics-de.zepp.com^
 ||api-glb-aeus2a.smoot.apple.com^
 ||api-glb-aeus2b.smoot.apple.com^
+||api-iam.intercom.io^
 ||api-js.mixpanel.com^
 ||api-lookup-aeus2a.smoot.apple.com^
 ||api-pro.urban-vpn.com^
@@ -2575,6 +2580,7 @@
 ||cfc74d76-dnsotls-ds.metric.gstatic.com^
 ||cfd828ab-dnsotls-ds.metric.gstatic.com^
 ||ch9f404.na1.hs-sales-engage.com^
+||channel-acs.m.taobao.com^
 ||chat-e2ee-mini.facebook.com^
 ||checkip.amazonaws.com^
 ||chickadee.smoot.apple.com^
@@ -2834,6 +2840,9 @@
 ||de26fabd-dnsotls-ds.metric.gstatic.com^
 ||de69f3ce-dnsotls-ds.metric.gstatic.com^
 ||dea4e982-dnsotls-ds.metric.gstatic.com^
+||deac-ams.dl.sourceforge.net^
+||deac-fra.dl.sourceforge.net^
+||deac-riga.dl.sourceforge.net^
 ||dealabs.digidip.net^
 ||deb55bbe-dnsotls-ds.metric.gstatic.com^
 ||decb0278-dnsotls-ds.metric.gstatic.com^
@@ -2866,6 +2875,7 @@
 ||doh.dns.apple.com^
 ||dorangesource.alicdn.com^
 ||download.db-ip.com^
+||downloads.sourceforge.net^
 ||dpm.demdex.net^
 ||dr4qe3ddw9y32.cloudfront.net^
 ||ds.frontend.weborama.fr^
@@ -3329,6 +3339,7 @@
 ||fls-eu.amazon.com^
 ||fls-eu.amazon.de^
 ||fls-eu.amazon.fr^
+||fls-na.amazon.com^
 ||font-public.canva.com^
 ||fonts.bunny.net^
 ||footprints-pa.googleapis.com^
@@ -3540,6 +3551,7 @@
 ||news.iadsdk.apple.com^
 ||news.tracking.laredoute.fr^
 ||next-works.it^
+||nexus-websocket-a.intercom.io^
 ||ngx-v4.amp-endpoint2.com^
 ||ngx-v6.amp-endpoint2.com^
 ||normandy.cdn.mozilla.net^
@@ -3752,6 +3764,8 @@
 ||services.fandom.com^
 ||session.bugsnag.goodreads.amazon.dev^
 ||settings-win.data.microsoft.com^
+||sf-eu-introserv-1.dl.sourceforge.net^
+||sf-eu-introserv-3.dl.sourceforge.net^
 ||shepherd.avcdn.net^
 ||sibautomation.com^
 ||site-assets.fontawesome.com^
@@ -3765,6 +3779,7 @@
 ||sonar-cdg.cdn.whatsapp.net^
 ||sonar6-fra.xx.fbcdn.net^
 ||sourceforge.net^
+||speech.platform.bing.com^
 ||spl.zeotap.com^
 ||spline.design^
 ||spo-ring.msedge.net^
@@ -3897,6 +3912,7 @@
 ||unagi.amazon.fr^
 ||unhappyweakness.com^
 ||unif-id.ssp.inmobi.com^
+||unlimited.dl.sourceforge.net^
 ||unpkg.com^
 ||unsubscribe.convertkit.com^
 ||upload-business.facebook.com^
@@ -3947,6 +3963,7 @@
 ||widget.trustpilot.com^
 ||widgets.rr.skeepers.io^
 ||widgets.wp.com^
+||windscribe.com^
 ||woodpecker.uc.cn^
 ||wordonline.nel.measure.office.net^
 ||workspacevideo-pa.clients6.google.com^
