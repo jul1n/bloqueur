@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-13T05:30:11Z
-! Rules: 4204
+! Updated: 2026-12-14T05:30:17Z
+! Rules: 4222
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2017,6 +2017,7 @@
 ||ads.stickyadstv.com^
 ||adsdk.bing.net^
 ||adserver-part-794439753.us-east-1.elb.amazonaws.com^
+||adv.sec.intl.miui.com^
 ||advertisement.bienici.com^
 ||ae.mmstat.com^
 ||ae01.alicdn.com^
@@ -2075,6 +2076,7 @@
 ||analytics.urban-vpn.com^
 ||analytics.webanalytics.op.europa.eu^
 ||android-context-data.googleapis.com^
+||andtab090308.triggers-v1.prod.mobile.weblab.a2z.com^
 ||api-2-0.spot.im^
 ||api-analytics-de.zepp.com^
 ||api-glb-aeus2a.smoot.apple.com^
@@ -2117,6 +2119,7 @@
 ||api.poool.fr^
 ||api.privacy-center.org^
 ||api.rlcdn.com^
+||api.sec.intl.miui.com^
 ||api.segment.io^
 ||api.smoot.apple.com^
 ||api.stores.eu-central-1.prod.mt.paets.advertising.amazon.dev^
@@ -2167,6 +2170,7 @@
 ||as.atlassian.com^
 ||asciiart.website^
 ||ase.aidcgroup.net^
+||ase.aliexpress.com^
 ||asiafilm.org^
 ||asset.easydmp.net^
 ||assets.activity.windows.com^
@@ -2614,6 +2618,7 @@
 ||cell1.stores.eu-south-2.prod.mt.paets.advertising.amazon.dev^
 ||cell1.stores.us-east-1.prod.mt.paets.advertising.amazon.dev^
 ||cell2.stores.us-east-1.prod.mt.paets.advertising.amazon.dev^
+||census-app.scorecardresearch.com^
 ||cf-trickplay.aux.pv-cdn.net^
 ||cf.iadsdk.apple.com^
 ||cf08080d-dnsotls-ds.metric.gstatic.com^
@@ -2892,6 +2897,7 @@
 ||de2-bid.adsrvr.org^
 ||de23a6be-dnsotls-ds.metric.gstatic.com^
 ||de26fabd-dnsotls-ds.metric.gstatic.com^
+||de54e5bf80924b0f8f8d0eff25855b35.fp.measure.office.com^
 ||de69f3ce-dnsotls-ds.metric.gstatic.com^
 ||dea4e982-dnsotls-ds.metric.gstatic.com^
 ||deac-ams.dl.sourceforge.net^
@@ -2917,6 +2923,7 @@
 ||dfa88351-dnsotls-ds.metric.gstatic.com^
 ||dfca8bfd-dnsotls-ds.metric.gstatic.com^
 ||dfce5519-dnsotls-ds.metric.gstatic.com^
+||dfd2a0dce6ed4abdb695c6a53a7af2a1.fp.measure.office.com^
 ||dfjiiec.r.af.d.sendibt2.com^
 ||direct-events-collector.spot.im^
 ||discover.aadrm.com^
@@ -2928,10 +2935,12 @@
 ||dmxleo.dailymotion.com^
 ||dns-tunnel-check.googlezip.net^
 ||dns.alidns.com^
+||dns.brahma.world^
 ||dns.digitalsize.net^
 ||dns.google^
 ||dns.wechat.com^
 ||dns11.quad9.net^
+||dnspub.restena.lu^
 ||doh.dns.apple.com^
 ||doq.dns4all.eu^
 ||dorangesource.alicdn.com^
@@ -3384,6 +3393,7 @@
 ||fd919683-dnsotls-ds.metric.gstatic.com^
 ||fdd62406-dnsotls-ds.metric.gstatic.com^
 ||fdj.edi5on.com^
+||fdj.fr^
 ||fe2022a5-dnsotls-ds.metric.gstatic.com^
 ||fe2b0bd1-dnsotls-ds.metric.gstatic.com^
 ||fe6928b4-dnsotls-ds.metric.gstatic.com^
@@ -3453,6 +3463,7 @@
 ||geover.prod.do.dsp.mp.microsoft.com^
 ||getpocket.com^
 ||gfonts.jifo.co^
+||gift.cool^
 ||git.chatgpt-team.site^
 ||global.px.quantserve.com^
 ||glotorrents.pw^
@@ -3468,6 +3479,7 @@
 ||graph.fbpigeon.com^
 ||graph.whatsapp.com^
 ||graph.whatsapp.net^
+||groupon-cdn.bloomreach.co^
 ||growth-pa.googleapis.com^
 ||gs-loc-new.ls-apple.com.akadns.net^
 ||gs-loc.apple.com^
@@ -3534,6 +3546,7 @@
 ||js.hsforms.net^
 ||js.intercomcdn.com^
 ||js.zi-scripts.com^
+||jupiter.intl.sys.miui.com^
 ||kalzyyfjnczfi.online^
 ||krk2.kargo.com^
 ||ks.invibes.com^
@@ -4037,6 +4050,7 @@
 ||tracker1.myporn.club^
 ||tracking.aatkit.com^
 ||tracking.cdiscount.com^
+||tracking.ibt.uber.com^
 ||tracking.meetdeal.fr^
 ||tracking.miui.com^
 ||tractebel-engie.com^
@@ -4080,7 +4094,9 @@
 ||upload2.fp.measure.office.com^
 ||ups.analytics.yahoo.com^
 ||us-east-sync.richaudience.com^
+||us-east-wum.alibaba.com^
 ||us-u.openx.net^
+||us.ynuf.aliapp.org^
 ||usage-ping.brave.com^
 ||user-sync.alkimi-onboarding.com^
 ||user-sync.fwmrm.net^
@@ -4161,6 +4177,7 @@
 ||www.econda-monitor.de^
 ||www.edmodo.com^
 ||www.fbsbx.com^
+||www.gift.cool^
 ||www.google-analytics.com^
 ||www.googleoptimize.com^
 ||www.googletagmanager.com^
@@ -4207,4 +4224,5 @@
 ||zn1nw4kggf7rbp9zm-carrefourpoc.siteintercept.qualtrics.com^
 ||zn2bgqcbovj2ssej7-cegid.siteintercept.qualtrics.com^
 ||zn3nqmjvwcwlbhd8s-avivgroup.siteintercept.qualtrics.com^
+||zombie.duolingo.com^
 ||zz.bdstatic.com^
