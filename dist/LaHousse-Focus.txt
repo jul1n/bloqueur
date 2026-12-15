@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-14T05:30:17Z
-! Rules: 4222
+! Updated: 2026-12-15T05:30:14Z
+! Rules: 4235
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -621,6 +621,7 @@
 ||377630e4a00399df789f8a1275056699a54f66750320597ed8ab16757968761.us-east-1.prod.service.minerva.devices.a2z.com^
 ||37bfda40-dnsotls-ds.metric.gstatic.com^
 ||3803e855-dnsotls-ds.metric.gstatic.com^
+||3815e03170534a09ae0e41258ef7d0a1.fp.measure.office.com^
 ||381637a6-dnsotls-ds.metric.gstatic.com^
 ||38215b13-dnsotls-ds.metric.gstatic.com^
 ||38231a1b-dnsotls-ds.metric.gstatic.com^
@@ -1073,6 +1074,7 @@
 ||5eqkao.cdn-settings.appsflyersdk.com^
 ||5f0506f5-dnsotls-ds.metric.gstatic.com^
 ||5f2a9566-dnsotls-ds.metric.gstatic.com^
+||5f2bb0ed56484e70bb147331df48b170.fp.measure.office.com^
 ||5f563180-dnsotls-ds.metric.gstatic.com^
 ||5f7d4503-dnsotls-ds.metric.gstatic.com^
 ||5f817319-dnsotls-ds.metric.gstatic.com^
@@ -2129,6 +2131,7 @@
 ||api.totallyacdn.com^
 ||api.usercentrics.eu^
 ||api.userway.org^
+||api.weather.com^
 ||api.webxtsvc.microsoft.com^
 ||api.whatsapp.net^
 ||api.windscribe.com^
@@ -2570,6 +2573,7 @@
 ||cdn-widgetsrepository.yotpo.com^
 ||cdn.506.io^
 ||cdn.adsafeprotected.com^
+||cdn.adsninja.ca^
 ||cdn.attraqt.io^
 ||cdn.braze.eu^
 ||cdn.brevo.com^
@@ -2795,6 +2799,7 @@
 ||d5p.de17a.com^
 ||d604d1d7-dnsotls-ds.metric.gstatic.com^
 ||d61ad847-dnsotls-ds.metric.gstatic.com^
+||d6530935ca8c0ccf128b983e1faaf36b.fp.measure.office.com^
 ||d65e7ab8-dnsotls-ds.metric.gstatic.com^
 ||d66a9400-dnsotls-ds.metric.gstatic.com^
 ||d6785c26-dnsotls-ds.metric.gstatic.com^
@@ -2933,6 +2938,8 @@
 ||dj1.baidu.com^
 ||dmp.adotmob.com^
 ||dmxleo.dailymotion.com^
+||dns-doh-no-safe-search.dnsforfamily.com^
+||dns-doh.dnsforfamily.com^
 ||dns-tunnel-check.googlezip.net^
 ||dns.alidns.com^
 ||dns.brahma.world^
@@ -3229,6 +3236,7 @@
 ||experimental-api.asm.skype.com^
 ||experiments.apple.com^
 ||extsentry.tesla.com^
+||eye.sbc47.com^
 ||f032b52a-dnsotls-ds.metric.gstatic.com^
 ||f04ea2cf8212445782350fc2a76dbd91.fp.measure.office.com^
 ||f0620376-5f17-4c60-985c-cffcd1403456-netseer-ipaddr-assoc.xy.fbcdn.net^
@@ -3435,6 +3443,7 @@
 ||fp.msedge.net^
 ||fpt.dfp.microsoft.com^
 ||fpt.live.com^
+||fr.resolver.msg.global.xiaomi.net^
 ||freebookspot.unblocked.bet^
 ||front-monitor.xpeng.com^
 ||front-monitoring.app.iraiser.eu^
@@ -3595,6 +3604,7 @@
 ||m.stripe.network^
 ||m.vzbl.eu^
 ||m365cdn.nel.measure.office.net^
+||mads-eu.amazon.com^
 ||mads.amazon-adsystem.com^
 ||mads.amazon.com^
 ||mail-ads.google.com^
@@ -3665,6 +3675,7 @@
 ||mum.alibabachengdun.com^
 ||mw1.gstatic.com^
 ||mybbc-analytics.files.bbci.co.uk^
+||n14.fpconfig.net^
 ||na01.safelinks.protection.outlook.com^
 ||network-eu-a.bazaarvoice.com^
 ||news.iadsdk.apple.com^
@@ -3759,6 +3770,7 @@
 ||platform.twitter.com^
 ||play-apps-features.googleusercontent.com^
 ||policy.jd.com^
+||poll.gras.samsungdm.com^
 ||pong.icloud.com^
 ||post.spmailtechnol.com^
 ||pps.whatsapp.net^
@@ -3782,6 +3794,7 @@
 ||prodregistryv2.org^
 ||promotional.storage.infomaniak.com^
 ||promotional.storage5.infomaniak.com^
+||protected-by.clarium.io^
 ||protection-toolbar.urban-vpn.com^
 ||proxy.safebrowsing.apple^
 ||ps.azurewaf.microsoft.com^
