@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-15T05:30:14Z
-! Rules: 4235
+! Updated: 2026-12-16T05:30:20Z
+! Rules: 4249
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2074,6 +2074,7 @@
 ||analytics.languagetoolplus.com^
 ||analytics.map.qq.com^
 ||analytics.renoval-veranda.com^
+||analytics.samsungknox.com^
 ||analytics.tiktok.com^
 ||analytics.urban-vpn.com^
 ||analytics.webanalytics.op.europa.eu^
@@ -2186,6 +2187,7 @@
 ||astrategy.beacon.qq.com^
 ||aswpsdkeu.com^
 ||atm-fp-direct.office.com^
+||ats-wrapper.privacymanager.io^
 ||audex.userreport.com^
 ||audid-api.taobao.com^
 ||augure.com^
@@ -2716,6 +2718,7 @@
 ||csync.loopme.me^
 ||ct.pinterest.com^
 ||ctrk.klclick.com^
+||d.alicdn.com^
 ||d.applovin.com^
 ||d.applvn.com^
 ||d.oracleinfinity.io^
@@ -2868,6 +2871,7 @@
 ||db86168e-dnsotls-ds.metric.gstatic.com^
 ||db9b0258-dnsotls-ds.metric.gstatic.com^
 ||dbbf57e0-dnsotls-ds.metric.gstatic.com^
+||dc.dqa.samsung.com^
 ||dc.oracleinfinity.io^
 ||dc.services.visualstudio.com^
 ||dc.volkswagen.fr^
@@ -3157,6 +3161,7 @@
 ||edge-chat.instagram.com^
 ||edge-mqtt.facebook.com^
 ||edge-prebid-pbs.g03.yahoodns.net^
+||edge.eu1.fullstory.com^
 ||edi5on.com^
 ||editor.svc.cloud.microsoft^
 ||ee036e3c-dnsotls-ds.metric.gstatic.com^
@@ -3224,6 +3229,7 @@
 ||eum-green-saas.instana.io^
 ||eum.instana.io^
 ||event.arte.tv^
+||event.probtp.com^
 ||event.xpeng.com^
 ||events.flagship.io^
 ||events.launchdarkly.com^
@@ -3422,6 +3428,7 @@
 ||ffe73fa6e54e.w.hcaptcha.com^
 ||fff7e273-dnsotls-ds.metric.gstatic.com^
 ||files.tlt-cdn.com^
+||filters.adtidy.org^
 ||find.api.micloud.xiaomi.net^
 ||firebase-settings.crashlytics.com^
 ||firebasedynamiclinks.googleapis.com^
@@ -3481,6 +3488,7 @@
 ||goatcounter.com^
 ||googleads.g.doubleclick.net^
 ||googleads4.g.doubleclick.net^
+||googleblog.blogspot.com^
 ||gorgias-convert.com^
 ||graph-fallback.facebook.com^
 ||graph-next.fp.measure.office.com^
@@ -3591,6 +3599,7 @@
 ||log32-normal-no1a.tiktokv.eu^
 ||logger.vwonehub.io^
 ||loggw-ex.alipay.com^
+||login-ds.dotomi.com^
 ||logincdn.msauth.net^
 ||logs.ads.vungle.com^
 ||logs1186.xiti.com^
@@ -3690,6 +3699,7 @@
 ||npaw1.rtl.fr^
 ||npaw6.rtl.fr^
 ||npaw7.rtl.fr^
+||ns1.fdn.fr^
 ||nsouciwheres.org^
 ||ntf.terre-solidaire.org^
 ||nw-umwatson.events.data.microsoft.com^
@@ -3818,6 +3828,7 @@
 ||pull-x1.wxlivecdn.com^
 ||pull-x2.wxlivecdn.com^
 ||px.ads.linkedin.com^
+||qcc.qualcomm.com^
 ||qimg.xiaohongshu.com^
 ||qmcbspz.pa-cd.com^
 ||qmpdwkf.pa-cd.com^
@@ -3895,6 +3906,7 @@
 ||scontent-fra3-1.cdninstagram.com^
 ||scontent-mrs2-2.cdninstagram.com^
 ||scontent.xx.fbcdn.net^
+||scripts-repo.reelevant.com^
 ||sdk-04.moengage.com^
 ||sdk-config.kameleoon.eu^
 ||sdk-services.uds.lenovo.com^
@@ -3905,6 +3917,7 @@
 ||sdk.mrf.io^
 ||sdk.open.phone.igexin.com^
 ||sdk.privacy-center.org^
+||sdk.pushmessage.samsung.com^
 ||sdk.trackingplan.com^
 ||sdk.woosmap.com^
 ||sdkapi.dsp-api.moloco.com^
@@ -4237,5 +4250,6 @@
 ||zn1nw4kggf7rbp9zm-carrefourpoc.siteintercept.qualtrics.com^
 ||zn2bgqcbovj2ssej7-cegid.siteintercept.qualtrics.com^
 ||zn3nqmjvwcwlbhd8s-avivgroup.siteintercept.qualtrics.com^
+||zn4yfl5y2qi5uv7li-carrefourpoc.siteintercept.qualtrics.com^
 ||zombie.duolingo.com^
 ||zz.bdstatic.com^
