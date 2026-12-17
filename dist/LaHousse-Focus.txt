@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-16T05:30:20Z
-! Rules: 4249
+! Updated: 2026-12-17T05:30:31Z
+! Rules: 4261
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -1072,6 +1072,8 @@
 ||5eddd4c0-dnsotls-ds.metric.gstatic.com^
 ||5ef26a70-dnsotls-ds.metric.gstatic.com^
 ||5eqkao.cdn-settings.appsflyersdk.com^
+||5eqkao.inapps.appsflyersdk.com^
+||5eqkao.launches.appsflyersdk.com^
 ||5f0506f5-dnsotls-ds.metric.gstatic.com^
 ||5f2a9566-dnsotls-ds.metric.gstatic.com^
 ||5f2bb0ed56484e70bb147331df48b170.fp.measure.office.com^
@@ -2315,6 +2317,7 @@
 ||ba8a2186-3ada-4f51-a741-9480ffa50603-netseer-ipaddr-assoc.xz.fbcdn.net^
 ||bad6754e-dnsotls-ds.metric.gstatic.com^
 ||baf94995607b.w.hcaptcha.com^
+||base.dns.mullvad.net^
 ||bat.bing.com^
 ||bat.bing.net^
 ||bb116296-dnsotls-ds.metric.gstatic.com^
@@ -2565,6 +2568,7 @@
 ||cd8012a1-dnsotls-ds.metric.gstatic.com^
 ||cd8a9d39-dnsotls-ds.metric.gstatic.com^
 ||cdc7b4b1-dnsotls-ds.metric.gstatic.com^
+||cdddef39d34446a4a02137a5b27ecf2f.fp.measure.office.com^
 ||cdf4c2aec3464d4697582c6307809e96.fp.measure.office.com^
 ||cdn-lfs-us-1.hf.co^
 ||cdn-settings.segment.com^
@@ -2686,6 +2690,7 @@
 ||config.fp.measure.office.com^
 ||config.gorgias.chat^
 ||config.inmobi.com^
+||config2.mparticle.com^
 ||configs.knotch.com^
 ||configsvr.msf.3g.qq.com^
 ||connect.ekomi.de^
@@ -2940,6 +2945,7 @@
 ||disqus.com^
 ||dit.whatsapp.net^
 ||dj1.baidu.com^
+||dls.di.atlas.samsung.com^
 ||dmp.adotmob.com^
 ||dmxleo.dailymotion.com^
 ||dns-doh-no-safe-search.dnsforfamily.com^
@@ -3179,6 +3185,7 @@
 ||ef46a0b3-c604-4647-b1e1-dc21ad26c901-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||ef46a0b3-c604-4647-b1e1-dc21ad26c901-netseer-ipaddr-assoc.xz.fbcdn.net^
 ||ef509df3-dnsotls-ds.metric.gstatic.com^
+||ef7e98e357a94647b4f94bdf6c4bc84a.fp.measure.office.com^
 ||ef7f450f-dnsotls-ds.metric.gstatic.com^
 ||efb1aa17c5044391bd810649839f863d.fp.measure.office.com^
 ||efb38f8a-dnsotls-ds.metric.gstatic.com^
@@ -3529,6 +3536,7 @@
 ||ib.adnxs-simple.com^
 ||ib.adnxs.com^
 ||ic3.events.data.microsoft.com^
+||identity.mparticle.com^
 ||identity.nel.measure.office.net^
 ||ieonline.microsoft.com^
 ||ih.adscale.de^
@@ -3660,6 +3668,7 @@
 ||mmg.whatsapp.net^
 ||mobile-2410.api.privacy-center.org^
 ||mobile-2450.api.privacy-center.org^
+||mobile-api.rokt.com^
 ||mobile-data.onetrust.io^
 ||mobile-production.content-square.net^
 ||mobile.events.data.microsoft.com^
@@ -3686,6 +3695,7 @@
 ||mybbc-analytics.files.bbci.co.uk^
 ||n14.fpconfig.net^
 ||na01.safelinks.protection.outlook.com^
+||nativesdks.mparticle.com^
 ||network-eu-a.bazaarvoice.com^
 ||news.iadsdk.apple.com^
 ||news.tracking.laredoute.fr^
@@ -3702,6 +3712,7 @@
 ||ns1.fdn.fr^
 ||nsouciwheres.org^
 ||ntf.terre-solidaire.org^
+||nts.xtracloud.net^
 ||nw-umwatson.events.data.microsoft.com^
 ||o115706.ingest.sentry.io^
 ||o1158394.ingest.us.sentry.io^
@@ -4053,6 +4064,7 @@
 ||tfl.nel.measure.office.net^
 ||the.gatekeeperconsent.com^
 ||themes.jifo.co^
+||time.xtracloud.net^
 ||tlx.3lift.com^
 ||tms.oracle.com^
 ||tnc16-normal-useastred.tiktokv.eu^
