@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-17T05:30:31Z
-! Rules: 4261
+! Updated: 2026-12-18T05:30:23Z
+! Rules: 4274
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -430,6 +430,7 @@
 ||25dca62e-dnsotls-ds.metric.gstatic.com^
 ||25e583129fe5418eab295d285f289ad6.fp.measure.office.com^
 ||26159793-dnsotls-ds.metric.gstatic.com^
+||26221382f5824c8fba7b3b8c94611aaa.fp.measure.office.com^
 ||2636a746-dnsotls-ds.metric.gstatic.com^
 ||2640d646-dnsotls-ds.metric.gstatic.com^
 ||264df762-dnsotls-ds.metric.gstatic.com^
@@ -752,6 +753,7 @@
 ||431fd812-dnsotls-ds.metric.gstatic.com^
 ||4335562d62774e15b606715c68827a60.fp.measure.office.com^
 ||434141c6-dnsotls-ds.metric.gstatic.com^
+||4346fcc8c9ee465e9b72159d6d1d5cdd.fp.measure.office.com^
 ||4352334e-dnsotls-ds.metric.gstatic.com^
 ||436193b9-dnsotls-ds.metric.gstatic.com^
 ||4397eb4d-dnsotls-ds.metric.gstatic.com^
@@ -2136,6 +2138,7 @@
 ||api.userway.org^
 ||api.weather.com^
 ||api.webxtsvc.microsoft.com^
+||api.weglot.com^
 ||api.whatsapp.net^
 ||api.windscribe.com^
 ||api.wonderpush.com^
@@ -2570,6 +2573,7 @@
 ||cdc7b4b1-dnsotls-ds.metric.gstatic.com^
 ||cdddef39d34446a4a02137a5b27ecf2f.fp.measure.office.com^
 ||cdf4c2aec3464d4697582c6307809e96.fp.measure.office.com^
+||cdn-bundler.nice-team.net^
 ||cdn-lfs-us-1.hf.co^
 ||cdn-settings.segment.com^
 ||cdn-v4.amp-endpoint2.com^
@@ -2593,6 +2597,7 @@
 ||cdn.facil-iti.app^
 ||cdn.imagin.studio^
 ||cdn.iubenda.com^
+||cdn.ketchjs.com^
 ||cdn.klaviyomail.com^
 ||cdn.matomo.cloud^
 ||cdn.mcauto-images-production.sendgrid.net^
@@ -2695,6 +2700,7 @@
 ||configsvr.msf.3g.qq.com^
 ||connect.ekomi.de^
 ||connect.facebook.net^
+||connect.nosto.com^
 ||connectivity-test.cloud.microsoft^
 ||connectivity-test.static.microsoft^
 ||connectivity-test.usercontent.microsoft^
@@ -2939,6 +2945,7 @@
 ||dfce5519-dnsotls-ds.metric.gstatic.com^
 ||dfd2a0dce6ed4abdb695c6a53a7af2a1.fp.measure.office.com^
 ||dfjiiec.r.af.d.sendibt2.com^
+||diagmon-serviceapi.samsungdm.com^
 ||direct-events-collector.spot.im^
 ||discover.aadrm.com^
 ||disneyplus.bn5x.net^
@@ -2957,6 +2964,7 @@
 ||dns.google^
 ||dns.wechat.com^
 ||dns11.quad9.net^
+||dns12.quad9.net^
 ||dnspub.restena.lu^
 ||doh.dns.apple.com^
 ||doq.dns4all.eu^
@@ -3379,6 +3387,7 @@
 ||fab5b9b8-dnsotls-ds.metric.gstatic.com^
 ||fadbde28-dnsotls-ds.metric.gstatic.com^
 ||fae3c968-dnsotls-ds.metric.gstatic.com^
+||family.dns.mullvad.net^
 ||fast.a.klaviyo.com^
 ||fastlane.rubiconproject.com^
 ||fastly.mirror.pkgbuild.com^
@@ -3543,6 +3552,7 @@
 ||image.s4.exct.net^
 ||image2.pubmatic.com^
 ||images.mailperformance.com^
+||imagesmx.cdscdn.com^
 ||imasdk.googleapis.com^
 ||in-ftd-65.nl3.vip.prod.criteo.com^
 ||in.appcenter.ms^
@@ -3558,6 +3568,7 @@
 ||intl-sdk-open-phone.getui.com^
 ||intl-talk.getui.com^
 ||ip-info.ff.avast.com^
+||ipapi.co^
 ||iphone-ld.apple.com^
 ||ir-sdk.guardease.com^
 ||j4rjghj9.r.us-west-2.awstrack.me^
@@ -3567,6 +3578,7 @@
 ||js-agent.newrelic.com^
 ||js-tag.zemanta.com^
 ||js.adsrvr.org^
+||js.antvoice.com^
 ||js.appboycdn.com^
 ||js.hsforms.net^
 ||js.intercomcdn.com^
@@ -3768,6 +3780,7 @@
 ||partiality.itunes.apple.com^
 ||partners.tradeinn.com^
 ||partners.tremorhub.com^
+||path2.xtracloud.net^
 ||pbs-raptive-eu.ay.delivery^
 ||pbs.yahoo.com^
 ||pdrl.fm^
