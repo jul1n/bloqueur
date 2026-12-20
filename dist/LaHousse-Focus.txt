@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-19T05:30:14Z
-! Rules: 4301
+! Updated: 2026-12-20T05:30:11Z
+! Rules: 4312
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2104,7 +2104,6 @@
 ||api.aadrm.com^
 ||api.ad.intl.xiaomi.com^
 ||api.altmetric.com^
-||api.amazon.fr^
 ||api.axept.io^
 ||api.config-security.com^
 ||api.consentframework.com^
@@ -2118,6 +2117,7 @@
 ||api.iadvize.com^
 ||api.ipify.org^
 ||api.iterable.com^
+||api.mediarithmics.com^
 ||api.metrics.eu-south-2.iris.apx.amazon.dev^
 ||api.mixpanel.com^
 ||api.mshop.bdtelemetry.amazon^
@@ -2579,6 +2579,7 @@
 ||cdddef39d34446a4a02137a5b27ecf2f.fp.measure.office.com^
 ||cdf4c2aec3464d4697582c6307809e96.fp.measure.office.com^
 ||cdn-bundler.nice-team.net^
+||cdn-gl.nmrodam.com^
 ||cdn-lfs-us-1.hf.co^
 ||cdn-prod.securiti.ai^
 ||cdn-settings.segment.com^
@@ -2590,6 +2591,7 @@
 ||cdn.506.io^
 ||cdn.adsafeprotected.com^
 ||cdn.adsninja.ca^
+||cdn.appconsent.io^
 ||cdn.attraqt.io^
 ||cdn.braze.eu^
 ||cdn.brevo.com^
@@ -2941,7 +2943,6 @@
 ||default.exp-tas.com^
 ||deff.nelreports.net^
 ||deploy.mopinion.com^
-||det-ta-g7g.amazon.com^
 ||deut1.fdj.fr^
 ||dev.visualwebsiteoptimizer.com^
 ||developers.facebook.com^
@@ -3495,6 +3496,7 @@
 ||gateway.instagram.com^
 ||gateway.prod.eu-west-1.forester.a2z.com^
 ||gateway.unityads.unity3d.com^
+||gc.zgo.at^
 ||gcdn.2mdn.net^
 ||gcp-img.slatic.net^
 ||geller-pa.googleapis.com^
@@ -3513,6 +3515,7 @@
 ||git.chatgpt-team.site^
 ||global.px.quantserve.com^
 ||glotorrents.pw^
+||go.aefinfo.fr^
 ||go.skimresources.com^
 ||go.together.ai^
 ||goatcounter.com^
@@ -3605,6 +3608,7 @@
 ||krk2.kargo.com^
 ||ks.invibes.com^
 ||l.lagazettefrance.fr^
+||l.lefigaro.fr^
 ||l.lepoint.fr^
 ||l.rtl.fr^
 ||lamssettings-pa.googleapis.com^
@@ -3642,6 +3646,7 @@
 ||logincdn.msauth.net^
 ||logs.ads.vungle.com^
 ||logs1186.xiti.com^
+||logs1238.xiti.com^
 ||logs1412.xiti.com^
 ||logws1357.ati-host.net^
 ||london.mirror.pkgbuild.com^
@@ -3667,6 +3672,7 @@
 ||matomo.biblibre.com^
 ||matomo.union-habitat.org^
 ||matomo9.ethibox.fr^
+||maxwell.france.tv^
 ||mcc-intl.inf.miui.com^
 ||mcc.intl.inf.miui.com^
 ||mcvzxrqc5ngql0lzp-fcvxwhq1xq.device.marketingcloudapis.com^
@@ -3802,6 +3808,7 @@
 ||partners.tradeinn.com^
 ||partners.tremorhub.com^
 ||path2.xtracloud.net^
+||path3.xtracloud.net^
 ||pbs-raptive-eu.ay.delivery^
 ||pbs.yahoo.com^
 ||pdrl.fm^
@@ -3886,6 +3893,7 @@
 ||r.info1.ca-technologies.fr^
 ||r.mail.francetransfert.numerique.gouv.fr^
 ||r.mails.lesplaisirsfruites.com^
+||r.openai.com^
 ||r.screeb.app^
 ||r.stripe.com^
 ||rat.rakuten.co.jp^
@@ -3964,6 +3972,7 @@
 ||sdk.iad-05.braze.com.cdn.cloudflare.net^
 ||sdk.mrf.io^
 ||sdk.open.phone.igexin.com^
+||sdk.out.usbla.net^
 ||sdk.privacy-center.org^
 ||sdk.pushmessage.samsung.com^
 ||sdk.trackingplan.com^
@@ -4046,6 +4055,7 @@
 ||static.srcspot.com^
 ||static.trueanthem.com^
 ||static2.sharepointonline.com^
+||stats.aefinfo.fr^
 ||stats.beta.gouv.fr^
 ||stats.data.gouv.fr^
 ||stats.g.doubleclick.net^
@@ -4155,7 +4165,6 @@
 ||umea.mirror.pkgbuild.com^
 ||umini.shujupie.com^
 ||umlazada.alibaba.com^
-||unagi-eu.amazon.com^
 ||unagi-na.amazon.com^
 ||unagi.amazon.com^
 ||unagi.amazon.de^
@@ -4195,6 +4204,7 @@
 ||vpn-api.proton.me^
 ||vpn.mozilla.org^
 ||w.anybound.vip^
+||w.usabilla.com^
 ||w3-reporting-nel.reddit.com^
 ||w6e6129091-gqydqnjwheydcojx.snr.whatsapp.net^
 ||wa.me^
@@ -4231,6 +4241,7 @@
 ||ws.batch.com^
 ||ws.facil-iti.com^
 ||wsmetrics.batch.com^
+||wst.lefigaro.fr^
 ||wtghf8.attr.appsflyersdk.com^
 ||wtghf8.cdn-settings.appsflyersdk.com^
 ||wtghf8.conversions.appsflyersdk.com^
