@@ -320,10 +320,17 @@ def extract_domains(text: str) -> set[str]:
         domain = m.group(1).lower()
         if domain.startswith("www."):
             domain = domain[4:]
-        if domain in IGNORED_HOSTS or domain.count(".") == 0:
+        if domain in IGNORED_HOSTS or domain.count(".") == 0 or is_ip_like(domain):
             continue
         domains.add(domain)
     return domains
+
+
+def is_ip_like(domain: str) -> bool:
+    """True si le dernier label est purement numérique : aucune extension de
+    domaine ne l'est, c'est donc une adresse IPv4 (ex. la ligne hosts
+    « 0.0.0.0 0.0.0.0 », que DOMAIN_RE lit comme le domaine « 0.0.0.0 »)."""
+    return domain.rsplit(".", 1)[-1].isdigit()
 
 
 # --------------------------------------------------------------------------- #
@@ -332,6 +339,17 @@ def extract_domains(text: str) -> set[str]:
 def is_excluded(domain: str, excluded: set[str]) -> bool:
     """True si `domain` est dans la liste d'exclusion, ou sous-domaine de celle-ci."""
     return domain in excluded or any(domain.endswith("." + ex) for ex in excluded)
+
+
+def protected_parents(excluded: set[str]) -> set[str]:
+    """Domaines parents (d'au moins deux labels) des domaines protégés :
+    a.b.example.com -> {b.example.com, example.com}."""
+    parents: set[str] = set()
+    for ex in excluded:
+        parts = ex.lower().split(".")
+        for i in range(1, len(parts) - 1):
+            parents.add(".".join(parts[i:]))
+    return parents
 
 
 MIN_HEALTHY_DOMAINS = 5  # en dessous de ce seuil, une source est probablement morte/vidée
@@ -428,6 +446,17 @@ def build_blocklist(per_source_domains: dict[str, set[str]], extra_domains: list
     all_domains |= {d.lower() for d in extra_domains}
     exact_file = HERE / "config" / "exclude-exact.txt"
     excluded_exact = {d.lower() for d in load_list(exact_file)} if exact_file.exists() else set()
+    if collapse:
+        # Une règle ||parent^ bloque aussi tous ses sous-domaines : un parent d'un
+        # domaine protégé (ex. gstatic.com pour connectivitycheck.gstatic.com)
+        # annulerait la protection. Il passe donc en exclusion exacte, comme les
+        # entrées d'exclude-exact.txt ; ses autres sous-domaines restent bloqués.
+        parents = protected_parents(excluded) - excluded_exact
+        dropped = parents & all_domains
+        if dropped:
+            log.warning("%d domaine(s) retiré(s) car parent(s) d'un domaine protégé : %s",
+                        len(dropped), ", ".join(sorted(dropped)))
+        excluded_exact |= parents
     all_domains = {d for d in all_domains if d not in excluded_exact and not is_excluded(d, excluded)}
     if collapse:
         before_collapse = len(all_domains)
