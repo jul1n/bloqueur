@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-20T05:30:11Z
-! Rules: 4312
+! Updated: 2026-12-21T05:30:20Z
+! Rules: 4324
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2784,6 +2784,7 @@
 ||d2c7xlmseob604.cloudfront.net^
 ||d2edf888-dnsotls-ds.metric.gstatic.com^
 ||d2o9p5vky89u4e.cloudfront.net^
+||d2wy8f7a9ursnm.cloudfront.net^
 ||d3060a49-dnsotls-ds.metric.gstatic.com^
 ||d31qbv1cthcecs.cloudfront.net^
 ||d320d0da-dnsotls-ds.metric.gstatic.com^
@@ -3492,6 +3493,7 @@
 ||g.live.com^
 ||g2.gumgum.com^
 ||game.weixin.qq.com^
+||gateway-outlook.bingviz.com^
 ||gateway.bingviz.microsoftapp.net^
 ||gateway.instagram.com^
 ||gateway.prod.eu-west-1.forester.a2z.com^
@@ -3573,6 +3575,7 @@
 ||images.mailperformance.com^
 ||imagesmx.cdscdn.com^
 ||imasdk.googleapis.com^
+||img.nui.media^
 ||in-ftd-65.nl3.vip.prod.criteo.com^
 ||in.appcenter.ms^
 ||incidents.diagnostics-eudb.office.com^
@@ -3600,7 +3603,10 @@
 ||js.adsrvr.org^
 ||js.antvoice.com^
 ||js.appboycdn.com^
+||js.hs-analytics.net^
+||js.hs-banner.com^
 ||js.hsforms.net^
+||js.hubspot.com^
 ||js.intercomcdn.com^
 ||js.zi-scripts.com^
 ||jupiter.intl.sys.miui.com^
@@ -3962,6 +3968,7 @@
 ||scontent-fra3-1.cdninstagram.com^
 ||scontent-mrs2-2.cdninstagram.com^
 ||scontent.xx.fbcdn.net^
+||script.crazyegg.com^
 ||scripts-repo.reelevant.com^
 ||sdk-04.moengage.com^
 ||sdk-config.kameleoon.eu^
@@ -4016,6 +4023,7 @@
 ||snssdk1233.onelink.me^
 ||sofia.trustx.org^
 ||sonar-cdg.cdn.whatsapp.net^
+||sonar-mrs.cdn.whatsapp.net^
 ||sonar6-fra.xx.fbcdn.net^
 ||sourceforge.net^
 ||speech.platform.bing.com^
@@ -4038,6 +4046,7 @@
 ||startup.mobile.yandex.net^
 ||static-cdn.spot.im^
 ||static-tracking.klaviyo.com^
+||static.addtoany.com^
 ||static.ads-twitter.com^
 ||static.ads.brave.com^
 ||static.adsafeprotected.com^
@@ -4084,6 +4093,7 @@
 ||t.paypal.com^
 ||t.saswata.cc^
 ||t.screeb.app^
+||t1.info.laposte.fr^
 ||tag.aticdn.net^
 ||tag.beyable.com^
 ||tagged-by.rubiconproject.net.akadns.net^
@@ -4145,6 +4155,7 @@
 ||trc-events.taboola.com^
 ||trc.taboola.com^
 ||trk.cocorico.store^
+||trk.cultura.com^
 ||try.abtasty.com^
 ||ts.eset.com^
 ||tunnel.googlezip.net^
@@ -4300,6 +4311,7 @@
 ||xy8lho.cdn-settings.appsflyersdk.com^
 ||xy8lho.conversions.appsflyersdk.com^
 ||xy8lho.dlsdk.appsflyersdk.com^
+||xy8lho.launches.appsflyersdk.com^
 ||y3r710.r.eu-west-1.awstrack.me^
 ||yggtorrent.si^
 ||ymp4.download^
