@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-21T05:30:20Z
-! Rules: 4324
+! Updated: 2026-12-22T05:30:17Z
+! Rules: 4327
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -387,6 +387,7 @@
 ||21a53017-dnsotls-ds.metric.gstatic.com^
 ||21a67e06-dnsotls-ds.metric.gstatic.com^
 ||21dff1dc-dnsotls-ds.metric.gstatic.com^
+||21ebb0d04b1b467dbab46e9e3a48fb88.fp.measure.office.com^
 ||22085c08-dnsotls-ds.metric.gstatic.com^
 ||2221a1fd-dnsotls-ds.metric.gstatic.com^
 ||22240882-dnsotls-ds.metric.gstatic.com^
@@ -766,6 +767,7 @@
 ||445a453b-dnsotls-ds.metric.gstatic.com^
 ||4468ac95-dnsotls-ds.metric.gstatic.com^
 ||4473d234c8d54e9d930e20be44cbcfdd.fp.measure.office.com^
+||4480bb987aaa4cc991f644a19610766c.fp.measure.office.com^
 ||44bb6343-dnsotls-ds.metric.gstatic.com^
 ||44ccdf0d-dnsotls-ds.metric.gstatic.com^
 ||44daa887-dnsotls-ds.metric.gstatic.com^
@@ -1183,6 +1185,7 @@
 ||66f66d6e-dnsotls-ds.metric.gstatic.com^
 ||671bf36d-dnsotls-ds.metric.gstatic.com^
 ||67258233-dnsotls-ds.metric.gstatic.com^
+||67268e9e4540.w.hcaptcha.com^
 ||677a6d5a-dnsotls-ds.metric.gstatic.com^
 ||67916c1f-dnsotls-ds.metric.gstatic.com^
 ||67d787dbb5e94e5cbc0071d8a9d722c6.fp.measure.office.com^
@@ -1531,6 +1534,7 @@
 ||88c78748-dnsotls-ds.metric.gstatic.com^
 ||88ecf806-dnsotls-ds.metric.gstatic.com^
 ||88f2b4a2b46e419eb70e36f44295a73e.fp.measure.office.com^
+||8908c8dfbb7c.w.hcaptcha.com^
 ||891cb371-dnsotls-ds.metric.gstatic.com^
 ||8928ef1d-dnsotls-ds.metric.gstatic.com^
 ||8942e94f-dnsotls-ds.metric.gstatic.com^
@@ -2067,8 +2071,6 @@
 ||aks-prod-switzerlandnorth.access-point.cloudmessaging.edge.microsoft.com^
 ||aks-prod-westeurope.access-point.cloudmessaging.edge.microsoft.com^
 ||alb.reddit.com^
-||altushost-bul.dl.sourceforge.net^
-||altushost-swe.dl.sourceforge.net^
 ||amdb.alice.licelus.com^
 ||amdc-sibling.alipay.com.cn^
 ||amdc.alipay.com^
@@ -2422,6 +2424,7 @@
 ||c.bing.com^
 ||c.msn.com^
 ||c.seloger.com^
+||c.sf-syn.com^
 ||c025798a-dnsotls-ds.metric.gstatic.com^
 ||c03d4b12-dnsotls-ds.metric.gstatic.com^
 ||c03eb8df-dnsotls-ds.metric.gstatic.com^
@@ -2744,6 +2747,7 @@
 ||d.alicdn.com^
 ||d.applovin.com^
 ||d.applvn.com^
+||d.delivery.consentmanager.net^
 ||d.oracleinfinity.io^
 ||d021a97a-dnsotls-ds.metric.gstatic.com^
 ||d0471980-dnsotls-ds.metric.gstatic.com^
@@ -2879,6 +2883,7 @@
 ||daf78f6c-dnsotls-ds.metric.gstatic.com^
 ||daffd53c-dnsotls-ds.metric.gstatic.com^
 ||data-edge.smartscreen.microsoft.com^
+||data.culture.gouv.fr^
 ||data.flurry.com^
 ||data.sigilium.com^
 ||datadog.pool.ntp.org^
@@ -2895,6 +2900,7 @@
 ||db86168e-dnsotls-ds.metric.gstatic.com^
 ||db9b0258-dnsotls-ds.metric.gstatic.com^
 ||dbbf57e0-dnsotls-ds.metric.gstatic.com^
+||dc.di.atlas.samsung.com^
 ||dc.dqa.samsung.com^
 ||dc.oracleinfinity.io^
 ||dc.services.visualstudio.com^
@@ -2934,9 +2940,6 @@
 ||de54e5bf80924b0f8f8d0eff25855b35.fp.measure.office.com^
 ||de69f3ce-dnsotls-ds.metric.gstatic.com^
 ||dea4e982-dnsotls-ds.metric.gstatic.com^
-||deac-ams.dl.sourceforge.net^
-||deac-fra.dl.sourceforge.net^
-||deac-riga.dl.sourceforge.net^
 ||dealabs.digidip.net^
 ||deb55bbe-dnsotls-ds.metric.gstatic.com^
 ||decb0278-dnsotls-ds.metric.gstatic.com^
@@ -2986,7 +2989,6 @@
 ||dorangesource.alicdn.com^
 ||doubleclick.net^
 ||download.db-ip.com^
-||downloads.sourceforge.net^
 ||dpm.demdex.net^
 ||dr4qe3ddw9y32.cloudfront.net^
 ||ds.frontend.weborama.fr^
@@ -3443,6 +3445,7 @@
 ||fe2022a5-dnsotls-ds.metric.gstatic.com^
 ||fe2b0bd1-dnsotls-ds.metric.gstatic.com^
 ||fe6928b4-dnsotls-ds.metric.gstatic.com^
+||fe73b83edc1e.w.hcaptcha.com^
 ||featureassets.org^
 ||federatedcompute-pa.googleapis.com^
 ||feedback-pa.clients6.google.com^
@@ -3741,6 +3744,7 @@
 ||n14.fpconfig.net^
 ||na01.safelinks.protection.outlook.com^
 ||nativesdks.mparticle.com^
+||nel.heroku.com^
 ||network-eu-a.bazaarvoice.com^
 ||news.iadsdk.apple.com^
 ||news.tracking.laredoute.fr^
@@ -3821,6 +3825,7 @@
 ||pebed.dm-event.net^
 ||peoplestackwebexperiments-pa.clients6.google.com^
 ||pepperly-static.pepper.com^
+||ph.supabase.com^
 ||phosphor-pa.googleapis.com^
 ||pi.ispot.tv^
 ||pi.reddit.com^
@@ -4007,8 +4012,6 @@
 ||services.fandom.com^
 ||session.bugsnag.goodreads.amazon.dev^
 ||settings-win.data.microsoft.com^
-||sf-eu-introserv-1.dl.sourceforge.net^
-||sf-eu-introserv-3.dl.sourceforge.net^
 ||shepherd.avcdn.net^
 ||sibautomation.com^
 ||singlelogin.re^
@@ -4025,7 +4028,6 @@
 ||sonar-cdg.cdn.whatsapp.net^
 ||sonar-mrs.cdn.whatsapp.net^
 ||sonar6-fra.xx.fbcdn.net^
-||sourceforge.net^
 ||speech.platform.bing.com^
 ||spl.zeotap.com^
 ||spline.design^
@@ -4162,6 +4164,7 @@
 ||tv.apple.com^
 ||tyrion.viafoura.co^
 ||tzm.protechts.net^
+||u.tampermonkey.net^
 ||u21017604.ct.sendgrid.net^
 ||u25608997.ct.sendgrid.net^
 ||u33936125.ct.sendgrid.net^
@@ -4182,7 +4185,6 @@
 ||unagi.amazon.fr^
 ||unhappyweakness.com^
 ||unif-id.ssp.inmobi.com^
-||unlimited.dl.sourceforge.net^
 ||unpkg.com^
 ||unsubscribe.convertkit.com^
 ||upload-business.facebook.com^
@@ -4198,6 +4200,7 @@
 ||user-sync.fwmrm.net^
 ||usersync.gumgum.com^
 ||usersync.samplicio.us^
+||v.tampermonkey.net^
 ||v.whatsapp.net^
 ||v0eikkqi7f.kameleoon.eu^
 ||v2.d41.co^
