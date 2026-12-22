@@ -1,6 +1,12 @@
 // Les listes sont servies telles quelles depuis le dépôt (raw.githubusercontent.com accepte
 // les lectures partielles et le CORS) : on ne lit que l'en-tête de chaque fichier.
 const RAW = "https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/";
+// La liste complète est publiée en release. GitHub n'autorise pas une page web à lire ces fichiers :
+// ses chiffres viennent du résumé dist/Liste.json, écrit par le robot après chaque publication.
+const RELEASE = "https://github.com/jul1n/bloqueur/releases/download/liste/";
+const summary = fetch(RAW + "Liste.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+// Tant que la première release n'existe pas, l'ancienne adresse reste proposée.
+const address = async (file) => (file === "Liste.txt" && (await summary) ? RELEASE : RAW) + file;
 const nf = new Intl.NumberFormat("fr-FR");
 const df = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" });
 
@@ -34,8 +40,17 @@ async function fillCard(card) {
     const el = card.querySelector(`[data-stat="${key}"]`);
     if (el) { el.textContent = value; if (cls) el.classList.add(cls); }
   };
-  card.querySelector("input").value = RAW + file;
+  card.querySelector("input").value = await address(file);
   try {
+    const info = file === "Liste.txt" ? await summary : null;
+    if (info) {
+      set("size", size(info.octets));
+      set("domains", nf.format(info.domaines));
+      totalDomains += info.domaines;
+      if (info.ajoutes !== null) netDiff = { added: info.ajoutes, removed: info.retires };
+      latest = new Date(info.genere_le);
+      return;
+    }
     const isFocus = file.startsWith("LaHousse");
     const text = await readHead(file, isFocus ? 0 : 800);
     sizes.then((all) => set("size", all[file] ? size(all[file]) : "—"));
@@ -67,7 +82,7 @@ Promise.all(cards.map(fillCard)).then(() => {
   document.querySelector("#last-update").textContent = latest ? df.format(latest) : "chaque nuit";
 });
 
-for (const a of document.querySelectorAll("[data-download]")) a.href = RAW + a.dataset.download;
+for (const a of document.querySelectorAll("[data-download]")) address(a.dataset.download).then((url) => { a.href = url; });
 
 // Copier l'adresse
 for (const btn of document.querySelectorAll(".copy")) {
