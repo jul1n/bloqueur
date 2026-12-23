@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-22T05:30:17Z
-! Rules: 4327
+! Updated: 2026-12-23T05:30:08Z
+! Rules: 4328
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2159,6 +2159,7 @@
 ||app-analytics-services.com^
 ||app-measurement.com^
 ||app-spm.com^
+||app.eu.adjust.com^
 ||app.framerstatic.com^
 ||app.recast.studio^
 ||app.usercentrics.eu^
