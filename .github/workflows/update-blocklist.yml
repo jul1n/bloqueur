@@ -45,15 +45,36 @@ jobs:
             --log-file run.log \
             --no-archive \
             --max-dead-pct 50
-        continue-on-error: true   # on committe quand même le résultat, l'échec du job est décidé plus bas
+        continue-on-error: true   # on publie quand même le résultat, l'échec du job est décidé plus bas
 
-      - name: Committer si changement
+      # La liste complète (86 Mo) est publiée en release, pas dans l'historique git :
+      # le fichier de la release « liste » est remplacé chaque jour, à la même adresse.
+      # Le résumé dist/Liste.json (quelques octets) alimente les chiffres du site.
+      - name: Résumer et contrôler la liste
+        run: python scripts/resume_liste.py dist/Liste.txt dist/Liste.json
+
+      - name: Publier la liste en release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view liste >/dev/null 2>&1; then
+            gh release create liste --target "$GITHUB_SHA" --title "Liste complète" \
+              --notes "Liste agrégée au format AdGuard, remplacée chaque nuit. Adresse stable : https://github.com/$GITHUB_REPOSITORY/releases/download/liste/Liste.txt"
+          fi
+          for essai in 1 2 3; do
+            gh release upload liste dist/Liste.txt --clobber && exit 0
+            sleep 20
+          done
+          echo "::error::La liste n'a pas pu être publiée."
+          exit 1
+
+      - name: Committer le résumé et les exclusions si changement
         run: |
           git config user.name "bloqueur-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add dist/Liste.txt config/exclude-domains.txt
+          git add dist/Liste.json config/exclude-domains.txt
           if ! git diff --cached --quiet; then
-            git commit -m "Mise à jour automatique de la blocklist ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+            git commit -m "Résumé quotidien de la blocklist ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
             git push origin HEAD:${{ github.ref_name }}
           else
             echo "Rien à committer (liste inchangée)."

@@ -19,8 +19,10 @@ https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/LaHousse-Focus.txt
 Pour un blocage maximal (Firebog, StevenBlack, AdAway, PolishFiltersTeam, etc.), désormais réunie en **un seul fichier** au format AdGuard DNS (`||domaine.com^`, sous-domaines redondants dédupliqués) :
 
 ```text
-https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/Liste.txt
+https://github.com/jul1n/bloqueur/releases/download/liste/Liste.txt
 ```
+
+> **Changement d'adresse.** L'ancienne adresse (`raw.githubusercontent.com/…/dist/Liste.txt`) répond toujours, mais son contenu n'est plus mis à jour. Remplacez-la par celle ci-dessus dans votre bloqueur.
 
 👉 Guide d'installation et statistiques en direct sur **https://jul1n.github.io/bloqueur/**.
 
@@ -180,7 +182,7 @@ est à jour. Désactivable avec `--no-header`, URL personnalisable avec
 ## Publier automatiquement sur GitHub
 
 Un workflow GitHub Actions (`.github/workflows/update-blocklist.yml`) génère
-et committe `Liste.txt` chaque jour à 4h UTC (`workflow_dispatch` permet
+`Liste.txt` et la publie dans la release `liste` chaque jour à 4h UTC (`workflow_dispatch` permet
 aussi un déclenchement manuel depuis l'onglet Actions) :
 
 - Le cache HTTP (`.cache/`) et le snapshot de diff (`Liste.txt.prev`) sont
@@ -190,8 +192,8 @@ aussi un déclenchement manuel depuis l'onglet Actions) :
 - Si `--max-dead-pct 30` est dépassé, le job échoue et le log complet est
   publié comme artefact GitHub — visible dans l'onglet Actions sans avoir à
   aller chercher ailleurs.
-- Rien n'est committé si la liste n'a pas changé (`git diff --cached
-  --quiet`), pour éviter de polluer l'historique avec des commits vides.
+- Seuls le résumé `dist/Liste.json` et `config/exclude-domains.txt` sont
+  committés : la liste elle-même n'alourdit plus l'historique du dépôt.
 
 Une fois en place, il suffit de pointer AdGuard Home vers l'URL brute :
 
