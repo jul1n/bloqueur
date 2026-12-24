@@ -25,7 +25,7 @@
     <p class="eyebrow">LISTES DE BLOCAGE · MISES À JOUR CHAQUE NUIT</p>
     <h1>Moins de pub.<br><em>Moins de pisteurs.</em></h1>
     <div class="hero-side">
-      <p>Une centaine de listes publiques, réunies, dédoublonnées et nettoyées en une seule.</p>
+      <p>Une centaine de listes publiques, réunies en une seule, sans doublons.</p>
       <p class="quiet">Copiez une adresse dans votre bloqueur DNS : il récupérera de lui-même chaque nouvelle version. Rien à installer, rien à relancer.</p>
       <div class="hero-meta" id="hero-meta" aria-live="polite">
         <span><strong id="total-domains">…</strong> domaines bloqués</span>
@@ -48,7 +48,7 @@
       <article class="list-card featured" data-file="LaHousse-Focus.txt" style="--tone:#247958">
         <div class="card-top"><span class="badge">★ Recommandée · Légère</span><span>Format AdGuard</span></div>
         <h3>LaHousse Focus</h3>
-        <p>La liste principale : légère, rapide et mise à jour chaque jour depuis les domaines réellement bloqués sur AdGuard Home, sans faux positifs.</p>
+        <p>La liste principale : légère, rapide et mise à jour chaque jour depuis les domaines réellement bloqués sur AdGuard Home.</p>
         <dl class="stats">
           <div><dt>Règles</dt><dd data-stat="domains">…</dd></div>
           <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
@@ -64,7 +64,7 @@
       <article class="list-card" data-file="Liste.txt" style="--tone:#abd7ff">
         <div class="card-top"><span>Complète · 1 fichier</span><span>Format AdGuard</span></div>
         <h3>Liste complète</h3>
-        <p>L’agrégation de ~60 listes publiques en un seul fichier, avec déduplication des sous-domaines redondants pour un blocage maximal.</p>
+        <p>L’agrégation d’une centaine de listes publiques, pour un blocage maximal. Au-delà des pubs et des pisteurs, elle bloque aussi des sites malveillants, de paris et de rencontres. Plus large, elle peut gêner certains sites.</p>
         <dl class="stats">
           <div><dt>Règles</dt><dd data-stat="domains">…</dd></div>
           <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
@@ -99,17 +99,17 @@
     <div class="panel" role="tabpanel" id="panel-pihole" aria-labelledby="tab-pihole">
       <ol>
         <li>Ouvrez l’interface de Pi-hole, menu <strong>Lists</strong> (ou <strong>Adlists</strong>).</li>
-        <li>Collez l’adresse de la <strong>liste A–L</strong>, ajoutez-la, puis faites de même avec la <strong>liste M–Z</strong>.</li>
+        <li>Collez l’adresse de la liste <strong>LaHousse Focus</strong>, puis ajoutez-la. Pour un blocage maximal, collez plutôt celle de la <strong>liste complète</strong>.</li>
         <li>Menu <strong>Tools → Update Gravity</strong> pour charger les domaines. Pi-hole se mettra ensuite à jour seul chaque semaine.</li>
       </ol>
-      <p class="quiet">Prévoyez un peu de mémoire : environ cinq millions de domaines, c’est confortable sur un Raspberry Pi 4, plus juste sur un modèle ancien. Sinon, préférez la liste Focus.</p>
+      <p class="quiet">Il faut une version de Pi-hole qui lit le format <code>||domaine^</code> (2023 ou plus récente). La liste complète compte plusieurs millions de domaines : elle demande de la mémoire, préférez Focus sur un modèle ancien.</p>
     </div>
 
     <div class="panel" role="tabpanel" id="panel-adguard" aria-labelledby="tab-adguard" hidden>
       <ol>
         <li>Menu <strong>Filtres → Listes de blocage DNS</strong>, puis <strong>Ajouter une liste de blocage → Ajouter une liste personnalisée</strong>.</li>
-        <li>Collez l’adresse de la <strong>liste A–L</strong> et donnez-lui un nom, puis recommencez avec la <strong>liste M–Z</strong>.</li>
-        <li>La liste <strong>Focus</strong>, au format AdGuard, s’ajoute de la même façon, seule ou en complément.</li>
+        <li>Collez l’adresse de la liste <strong>LaHousse Focus</strong> et donnez-lui un nom.</li>
+        <li>Pour un blocage maximal, ajoutez de la même façon la <strong>liste complète</strong>.</li>
       </ol>
       <p class="quiet">Réglez l’intervalle de mise à jour des filtres sur 24 heures pour suivre les versions de la nuit.</p>
     </div>
@@ -120,16 +120,16 @@
         <li>Tout en bas, <strong>Importer…</strong> : collez l’adresse de la <strong>liste Focus</strong>.</li>
         <li><strong>Appliquer les changements</strong>.</li>
       </ol>
-      <p class="quiet">Les listes complètes sont trop lourdes pour une extension de navigateur : réservez-les à un bloqueur DNS (Pi-hole, AdGuard Home).</p>
+      <p class="quiet">La liste complète est trop lourde pour une extension de navigateur : réservez-la à un bloqueur DNS (Pi-hole, AdGuard Home).</p>
     </div>
 
     <div class="panel" role="tabpanel" id="panel-hosts" aria-labelledby="tab-hosts" hidden>
       <ol>
-        <li>Téléchargez la liste : <a data-download="LaHousse-Focus.txt" href="#">LaHousse Focus</a> (recommandée) ou <a data-download="Liste.txt" href="#">Liste complète</a>.</li>
-        <li>Ajoutez leur contenu à la fin de votre fichier hosts : <code>/etc/hosts</code> sous Linux et macOS, <code>C:\Windows\System32\drivers\etc\hosts</code> sous Windows (en administrateur).</li>
+        <li><button type="button" class="copy" id="hosts-download">Télécharger Focus au format hosts</button> <span id="hosts-status" role="status"></span></li>
+        <li>Ajoutez son contenu à la fin de votre fichier hosts : <code>/etc/hosts</code> sous Linux et macOS, <code>C:\Windows\System32\drivers\etc\hosts</code> sous Windows (en administrateur).</li>
         <li>Recommencez de temps en temps : un fichier hosts ne se met pas à jour tout seul.</li>
       </ol>
-      <p class="quiet">Un hosts de plusieurs millions de lignes peut ralentir certains systèmes, Windows en particulier. Un bloqueur DNS est plus adapté.</p>
+      <p class="quiet">Un fichier hosts ne bloque que les noms exacts, pas leurs sous-domaines : il protège moins bien qu’un bloqueur DNS. La liste complète est trop lourde pour cet usage.</p>
     </div>
   </section>
 

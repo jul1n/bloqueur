@@ -446,6 +446,10 @@ def build_blocklist(per_source_domains: dict[str, set[str]], extra_domains: list
     all_domains |= {d.lower() for d in extra_domains}
     exact_file = HERE / "config" / "exclude-exact.txt"
     excluded_exact = {d.lower() for d in load_list(exact_file)} if exact_file.exists() else set()
+    # Sites courants : l'adresse, sa forme www et ses parents ne sont jamais bloqués.
+    common_file = HERE / "config" / "sites-courants.txt"
+    common = {d.lower() for d in load_list(common_file)} if common_file.exists() else set()
+    excluded_exact |= common | {"www." + d for d in common} | protected_parents(common)
     if collapse:
         # Une règle ||parent^ bloque aussi tous ses sous-domaines : un parent d'un
         # domaine protégé (ex. gstatic.com pour connectivitycheck.gstatic.com)

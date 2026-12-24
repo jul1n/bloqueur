@@ -88,7 +88,7 @@ https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt
 # AdAway Default Blocklist
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_2.txt
 # 1Hosts (Xtra)
-https://adguardteam.github.io/HostlistsRegistry/assets/filter_70.txt
+# Retirée le 2026-12-24 (1Hosts Xtra, bloque des sites courants) : filter_70.txt
 # AdGuard DNS Popup Hosts filter
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt
 # AWAVenue Ads Rule
@@ -134,13 +134,13 @@ https://adguardteam.github.io/HostlistsRegistry/assets/filter_60.txt
 # Phishing Army
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_18.txt
 # HaGeZi's DynDNS Blocklist
-https://adguardteam.github.io/HostlistsRegistry/assets/filter_54.txt
+# Retirée le 2026-12-24 (DNS dynamique, pas de la publicité) : filter_54.txt
 # NoCoin Filter List
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_8.txt
 # HaGeZi's Encrypted DNS/VPN/Proxy/Tunnels Bypass
-https://adguardteam.github.io/HostlistsRegistry/assets/filter_52.txt
+# Retirée le 2026-12-24 (VPN, Tor et DNS chiffré, pas de la publicité) : filter_52.txt
 # HaGeZi's URL Shortener Blocklist
-https://adguardteam.github.io/HostlistsRegistry/assets/filter_68.txt
+# Retirée le 2026-12-24 (raccourcisseurs de liens, pas de la publicité) : filter_68.txt
 # HaGeZi's The World's Most Abused TLDs
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_56.txt
 # HaGeZi's Threat Intelligence Feeds
