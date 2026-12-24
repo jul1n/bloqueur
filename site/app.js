@@ -84,8 +84,31 @@ Promise.all(cards.map(fillCard)).then(() => {
 
 for (const a of document.querySelectorAll("[data-download]")) address(a.dataset.download).then((url) => { a.href = url; });
 
+// Fichier hosts : Focus est au format AdGuard, que le système ne lit pas. On la convertit ici.
+const toHosts = (text) => {
+  const domains = [...text.matchAll(/^\|\|([a-z0-9._-]+)\^(?:\$important)?\s*$/gim)].map((m) => m[1].toLowerCase());
+  return { count: domains.length, text: "# LaHousse Focus, format hosts : https://jul1n.github.io/bloqueur/\n" + domains.map((d) => `0.0.0.0 ${d}\n`).join("") };
+};
+const hostsButton = document.querySelector("#hosts-download");
+hostsButton.addEventListener("click", async () => {
+  const status = document.querySelector("#hosts-status");
+  hostsButton.disabled = true;
+  status.textContent = "Préparation…";
+  try {
+    const { count, text } = toHosts(await readHead("LaHousse-Focus.txt", 0));
+    if (!count) throw new Error("liste vide");
+    const url = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
+    Object.assign(document.createElement("a"), { href: url, download: "hosts-lahousse-focus.txt" }).click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    status.textContent = `${nf.format(count)} domaines enregistrés.`;
+  } catch {
+    status.textContent = "La liste n’a pas pu être lue. Réessayez dans un moment.";
+  }
+  hostsButton.disabled = false;
+});
+
 // Copier l'adresse
-for (const btn of document.querySelectorAll(".copy")) {
+for (const btn of document.querySelectorAll(".url-row .copy")) {
   btn.addEventListener("click", async () => {
     const input = btn.parentElement.querySelector("input");
     try { await navigator.clipboard.writeText(input.value); }

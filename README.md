@@ -4,7 +4,7 @@ Listes de blocage DNS (publicités & pisteurs), prêtes à l'emploi pour **AdGua
 
 ## ⭐ Liste recommandée : LaHousse Focus
 
-La liste principale à utiliser au quotidien — **légère, rapide et sans faux positifs** :
+La liste principale à utiliser au quotidien — **légère et rapide** :
 
 ```text
 https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/LaHousse-Focus.txt
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/LaHousse-Focus.txt
 
 - **Format** : AdGuard DNS (`||domaine.com^`)
 - **Contenu** : uniquement les domaines réellement rencontrés et bloqués en production sur AdGuard Home (mode cumulatif), ce qui la garde très compacte (~4 000 règles) comparée aux méga-listes de plusieurs millions d'entrées.
-- **Zéro faux positif** : synchronisée automatiquement chaque jour avec exclusion de toute la liste verte.
+- **Peu de blocages à tort** : synchronisée automatiquement chaque jour, sans les domaines de la liste verte.
 
-## Liste complète (agrégation de ~60 sources publiques)
+## Liste complète (agrégation d’une centaine de sources publiques)
 
 Pour un blocage maximal (Firebog, StevenBlack, AdAway, PolishFiltersTeam, etc.), désormais réunie en **un seul fichier** au format AdGuard DNS (`||domaine.com^`, sous-domaines redondants dédupliqués) :
 
@@ -128,6 +128,7 @@ immédiatement, en parallèle des téléchargements encore en cours.
 
 - `sources.txt` — une URL de blocklist par ligne. Ajouter/retirer une source
   ne demande aucune modification du script.
+- `sites-courants.txt` — sites que la liste ne doit jamais bloquer (banques, services publics, médias…). La publication s'arrête si l'un d'eux y figure, ou si la liste perd plus de 20 % d'un jour à l'autre. Après le retrait voulu d'une source, lancer l'automatisation à la main en cochant « Publier même si la liste perd plus de 20 % ».
 - `extra-domains.txt` — domaines à toujours inclure (ta liste perso).
 - un fichier d'exclusion optionnel (`--exclude`) pour protéger des domaines
   que les listes sources bloquent à tort.
