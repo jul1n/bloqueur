@@ -5,10 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bloqueur — listes de blocage pub et pisteurs</title>
 <meta name="description" content="Des listes de blocage publicitaire et de pisteurs, agrégées chaque nuit depuis une centaine de sources publiques, prêtes pour Pi-hole, AdGuard Home ou un fichier hosts.">
-<meta name="theme-color" content="#151918">
+<meta name="theme-color" content="#eef2ed">
+<link rel="canonical" href="https://jul1n.github.io/bloqueur/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bloqueur — moins de pub, moins de pisteurs">
+<meta property="og:description" content="Lâchez un nom de domaine dans le tamis et voyez si les vraies règles l’arrêtent. Deux listes prêtes pour Pi-hole, AdGuard Home et uBlock Origin.">
+<meta property="og:url" content="https://jul1n.github.io/bloqueur/">
+<meta property="og:image" content="https://jul1n.github.io/bloqueur/partage.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23247958' stroke-width='4'/%3E%3Cpath d='M7 25 25 7' stroke='%23247958' stroke-width='4'/%3E%3C/svg%3E">
+<script>try{if(localStorage.getItem("bloqueur-theme")==="sombre")document.documentElement.dataset.theme="sombre"}catch(e){}document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
+<script src="app.js" type="module"></script>
 </head>
 <body>
 <a class="skip" href="#listes">Aller aux listes</a>
@@ -18,78 +26,147 @@
     <a href="#listes">Les listes</a>
     <a href="#installer">Installer</a>
     <a href="https://github.com/jul1n/bloqueur" target="_blank" rel="noopener">GitHub ↗</a>
+    <button type="button" id="theme" class="js-seul" aria-pressed="false">Thème sombre</button>
   </nav>
 </header>
 <main>
-  <section class="hero">
-    <p class="eyebrow">LISTES DE BLOCAGE · MISES À JOUR CHAQUE NUIT</p>
-    <h1>Moins de pub.<br><em>Moins de pisteurs.</em></h1>
-    <div class="hero-side">
-      <p>Une centaine de listes publiques, réunies en une seule, sans doublons.</p>
-      <p class="quiet">Copiez une adresse dans votre bloqueur DNS : il récupérera de lui-même chaque nouvelle version. Rien à installer, rien à relancer.</p>
-      <div class="hero-meta" id="hero-meta" aria-live="polite">
-        <span><strong id="total-domains">…</strong> domaines bloqués</span>
-        <span>Depuis la veille : <strong id="net-diff">…</strong></span>
-        <span>Mise à jour : <strong id="last-update">…</strong></span>
+<section class="salle" id="salle">
+  <div class="fond"><div class="poste" id="scene">
+    <svg class="repli" viewBox="0 0 940 300" role="img" aria-label="Les 94 sources lues le 24 décembre 2026, de 1 201 447 domaines pour la plus grande à quelques dizaines pour les plus petites."><path fill="none" stroke="currentColor" stroke-width="7" d="M5 300V10M15 300V48M25 300V90M35 300V90M45 300V103M55 300V122M65 300V122M75 300V201M85 300V229M95 300V229M105 300V235M115 300V241M125 300V242M135 300V242M145 300V247M155 300V247M165 300V250M175 300V250M185 300V252M195 300V265M205 300V265M215 300V268M225 300V275M235 300V282M245 300V283M255 300V283M265 300V285M275 300V285M285 300V286M295 300V288M305 300V289M315 300V290M325 300V293M335 300V295M345 300V295M355 300V295M365 300V296M375 300V296M385 300V296M395 300V296M405 300V297M415 300V297M425 300V297M435 300V297M445 300V297M455 300V298M465 300V298M475 300V298M485 300V298M495 300V298M505 300V298M515 300V299M525 300V299M535 300V299M545 300V299M555 300V299M565 300V299M575 300V299M585 300V299M595 300V299M605 300V299M615 300V299M625 300V299M635 300V299M645 300V299M655 300V299M665 300V299M675 300V299M685 300V299M695 300V299M705 300V299M715 300V299M725 300V299M735 300V299M745 300V299M755 300V299M765 300V299M775 300V299M785 300V299M795 300V299M805 300V299M815 300V299M825 300V299M835 300V299M845 300V299M855 300V299M865 300V299M875 300V299M885 300V299M895 300V299M905 300V299M915 300V299M925 300V299M935 300V299"/></svg>
+    <p id="etiquette" aria-hidden="true" hidden></p>
+  </div></div>
+
+  <div class="accueil">
+    <h1>Moins de pub. <em>Moins de pisteurs.</em></h1>
+
+    <aside class="journal" aria-labelledby="titre-journal">
+      <h2 id="titre-journal">Journal des requêtes</h2>
+      <p id="bilan">7 arrêtées sur 16</p>
+      <ol id="journal">
+        <li><button type="button" disabled><span class="nom">fr.wikipedia.org</span><span class="verdict">Passe</span><span class="role">Encyclopédie</span></button></li>
+        <li class="stop"><button type="button"><span class="nom">securepubads.g.doubleclick.net</span><span class="verdict">Arrêtée</span><span class="role">Publicité, Google</span></button></li>
+        <li class="stop"><button type="button"><span class="nom">www.google-analytics.com</span><span class="verdict">Arrêtée</span><span class="role">Mesure d’audience, Google</span></button></li>
+        <li><button type="button" disabled><span class="nom">www.service-public.fr</span><span class="verdict">Passe</span><span class="role">Site public</span></button></li>
+        <li><button type="button" disabled><span class="nom">cdn.taboola.com</span><span class="verdict">Passe</span><span class="role">Articles sponsorisés</span></button></li>
+        <li class="stop"><button type="button"><span class="nom">static.hotjar.com</span><span class="verdict">Arrêtée</span><span class="role">Enregistrement des gestes</span></button></li>
+        <li><button type="button" disabled><span class="nom">meteofrance.com</span><span class="verdict">Passe</span><span class="role">Météo</span></button></li>
+        <li class="stop"><button type="button"><span class="nom">aax.amazon-adsystem.com</span><span class="verdict">Arrêtée</span><span class="role">Publicité, Amazon</span></button></li>
+        <li class="stop"><button type="button"><span class="nom">connect.facebook.net</span><span class="verdict">Arrêtée</span><span class="role">Module de Facebook</span></button></li>
+        <li><button type="button" disabled><span class="nom">fonts.gstatic.com</span><span class="verdict">Passe</span><span class="role">Polices de caractères</span></button></li>
+        <li><button type="button" disabled><span class="nom">static.criteo.net</span><span class="verdict">Passe</span><span class="role">Reciblage publicitaire</span></button></li>
+        <li class="stop"><button type="button"><span class="nom">ib.adnxs.com</span><span class="verdict">Arrêtée</span><span class="role">Enchères publicitaires</span></button></li>
+        <li><button type="button" disabled><span class="nom">i.ytimg.com</span><span class="verdict">Passe</span><span class="role">Images de YouTube</span></button></li>
+        <li><button type="button" disabled><span class="nom">xiti.com</span><span class="verdict">Passe</span><span class="role">Mesure d’audience</span></button></li>
+        <li><button type="button" disabled><span class="nom">www.radiofrance.fr</span><span class="verdict">Passe</span><span class="role">Radio</span></button></li>
+        <li class="stop"><button type="button"><span class="nom">sb.scorecardresearch.com</span><span class="verdict">Arrêtée</span><span class="role">Mesure d’audience</span></button></li>
+      </ol>
+      <p class="aide js-seul">Touchez un nom arrêté, ici ou dans le tamis : il passe, comme avec la liste blanche de votre bloqueur.</p>
+    </aside>
+
+    <div class="pupitre js-seul">
+      <form id="essai">
+        <label for="nom">Lâchez un nom de domaine dans le tamis</label>
+        <div class="ligne"><span aria-hidden="true">&gt;</span><input id="nom" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="s.youtube.com" aria-describedby="verdict"><button type="submit">Lâcher</button></div>
+      </form>
+      <div class="reglages">
+        <fieldset>
+          <legend class="sr">Listes dans le tamis</legend>
+          <label><input type="checkbox" id="avec-focus" checked> LaHousse Focus</label>
+          <label><input type="checkbox" id="avec-complete"> Liste complète</label>
+        </fieldset>
+        <label class="pente">Incliner <input type="range" id="incliner" min="-34" max="34" value="0"></label>
+        <button type="button" id="vider">Vider</button>
+        <button type="button" id="recharger">Relancer</button>
       </div>
+      <div id="verdict" role="status"><p>Essayez aussi <button type="button" class="idee">googleads.g.doubleclick.net</button> ou <button type="button" class="idee">fr.wikipedia.org</button></p></div>
     </div>
-  </section>
+  </div>
 
-  <section id="listes">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">LES LISTES</p>
-        <h2>Choisissez votre niveau</h2>
+  <div class="etape"><div class="fiche">
+    <h2>Un appareil demande une adresse</h2>
+    <p>Avant d’afficher une page, il cherche où se trouve chaque nom : ici <code class="ex-nom">googleads.g.doubleclick.net</code>. Votre bloqueur DNS reçoit la question en premier.</p>
+  </div></div>
+  <div class="etape"><div class="fiche">
+    <h2>Il retire un morceau, puis un autre</h2>
+    <p>Le nom entier est-il dans la liste ? Sinon, le bloqueur enlève ce qui précède le premier point et regarde encore.</p>
+  </div></div>
+  <div class="etape"><div class="fiche">
+    <h2>La règle s’emboîte</h2>
+    <p><code class="ex-regle">||doubleclick.net^</code> arrête ce domaine et tous ses sous-domaines. L’adresse n’est pas donnée : rien ne se charge.</p>
+    <p class="quiet">Le bloqueur ne lit que les noms. Une publicité servie depuis l’adresse du site lui-même passe.</p>
+  </div></div>
+  <div class="etape"><div class="fiche">
+    <h2>94 sources lues en une nuit</h2>
+    <p>Chaque barre est une liste publique, à l’échelle : 10&nbsp;700&nbsp;668 domaines au total le 24 décembre 2026. <span class="js-seul">Touchez une barre pour voir son nom.</span></p>
+  </div></div>
+  <div class="etape"><div class="fiche">
+    <h2>Beaucoup disent la même chose</h2>
+    <p class="compteur js-seul" aria-hidden="true"><span id="compteur">10&nbsp;700&nbsp;668</span> domaines</p>
+    <p>Une fois les listes réunies et les doublons retirés, il en reste 4&nbsp;518&nbsp;087.</p>
+  </div></div>
+  <div class="etape"><div class="fiche">
+    <h2>Une seule liste, ou un petit cube</h2>
+    <p>Un domaine bloqué couvre déjà ses sous-domaines : 3&nbsp;492&nbsp;894 règles suffisent. C’est la <b class="bleu">Liste complète</b>.</p>
+    <p>Le petit cube vert, à la même échelle, c’est <b class="vert">LaHousse Focus</b> : 4&nbsp;330 règles, tirées des domaines réellement bloqués sur AdGuard Home.</p>
+    <p><a class="principal" href="#listes">Choisir ma liste</a></p>
+  </div></div>
+</section>
+
+<section id="listes" class="bloc">
+  <h2>Choisissez votre niveau</h2>
+  <p class="chapo">Deux listes au format AdGuard DNS. Copiez une adresse dans votre bloqueur : il récupérera de lui-même chaque nouvelle version.</p>
+  <div class="deux">
+    <article class="liste focus" data-file="LaHousse-Focus.txt">
+      <h3>LaHousse Focus</h3>
+      <p class="chiffres"><b data-stat="domains">4&nbsp;330</b> règles, <span data-stat="size">169 ko</span></p>
+      <p><strong>Recommandée au quotidien.</strong> Légère, rapide et mise à jour chaque jour depuis les domaines réellement bloqués sur AdGuard Home.</p>
+      <pre tabindex="0" aria-label="Début du fichier LaHousse Focus et quelques règles">! Title: LaHousse Focus
+! Format: AdGuard DNS
+! Updated: 2026-12-24T05:30:21Z
+! Rules: 4330
+…
+||analytics.tiktok.com^
+||doubleclick.net^
+||px.ads.linkedin.com^
+||static.hotjar.com^
+||www.google-analytics.com^
+…</pre>
+      <div class="url-row">
+        <label for="url-focus">Adresse de la liste LaHousse Focus</label>
+        <input id="url-focus" readonly value="https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/LaHousse-Focus.txt">
+        <button type="button" class="copy js-seul">Copier</button>
       </div>
-      <p>Deux listes au format AdGuard DNS (<code>||domaine^</code>),<br>prêtes à coller en une seule URL.</p>
-    </div>
-
-    <div class="lists">
-      <article class="list-card featured" data-file="LaHousse-Focus.txt" style="--tone:#247958">
-        <div class="card-top"><span class="badge">★ Recommandée · Légère</span><span>Format AdGuard</span></div>
-        <h3>LaHousse Focus</h3>
-        <p>La liste principale : légère, rapide et mise à jour chaque jour depuis les domaines réellement bloqués sur AdGuard Home.</p>
-        <dl class="stats">
-          <div><dt>Règles</dt><dd data-stat="domains">…</dd></div>
-          <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
-          <div><dt>Usage</dt><dd>Recommandée au quotidien</dd></div>
-        </dl>
-        <div class="url-row">
-          <label class="sr" for="url-focus">Adresse de la liste LaHousse Focus</label>
-          <input id="url-focus" readonly>
-          <button type="button" class="copy">Copier</button>
-        </div>
-      </article>
-
-      <article class="list-card" data-file="Liste.txt" style="--tone:#abd7ff">
-        <div class="card-top"><span>Complète · 1 fichier</span><span>Format AdGuard</span></div>
-        <h3>Liste complète</h3>
-        <p>L’agrégation d’une centaine de listes publiques, pour un blocage maximal. Au-delà des pubs et des pisteurs, elle bloque aussi des sites malveillants, de paris et de rencontres. Plus large, elle peut gêner certains sites.</p>
-        <dl class="stats">
-          <div><dt>Règles</dt><dd data-stat="domains">…</dd></div>
-          <div><dt>Poids</dt><dd data-stat="size">…</dd></div>
-          <div><dt>Usage</dt><dd>Blocage maximal</dd></div>
-        </dl>
-        <div class="url-row">
-          <label class="sr" for="url-full">Adresse de la liste complète</label>
-          <input id="url-full" readonly>
-          <button type="button" class="copy">Copier</button>
-        </div>
-      </article>
-    </div>
-    <p class="quiet note"><strong>LaHousse Focus</strong> suffit dans la plupart des cas. Pour un blocage maximal, utilisez la <strong>Liste complète</strong> (un seul fichier). Chiffres lus en direct dans les fichiers.</p>
-  </section>
-
-  <section id="installer">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">INSTALLER</p>
-        <h2>En trois minutes</h2>
+    </article>
+    <article class="liste complete" data-file="Liste.txt">
+      <h3>Liste complète</h3>
+      <p class="chiffres"><b data-stat="domains">3&nbsp;492&nbsp;667</b> règles, <span data-stat="size">76 Mo</span></p>
+      <p><strong>Blocage maximal.</strong> Une centaine de listes publiques, sans doublons. Au-delà des pubs et des pisteurs, elle bloque aussi des sites malveillants, de paris et de rencontres. Plus large, elle peut gêner certains sites.</p>
+      <pre tabindex="0" aria-label="Début du fichier de la liste complète et quelques règles">! Title: bloqueur — blocklist pub/tracker agrégée
+! Généré le : 2026-12-24T17:44:48
+! Sources : 98 (94 OK, 0 en cache, 4 mortes)
+! Domaines : 3492894
+…
+||adnxs.com^
+||criteo.net^
+||doubleclick.net^
+||taboola.com^
+||xiti.com^
+…</pre>
+      <div class="url-row">
+        <label for="url-full">Adresse de la liste complète</label>
+        <input id="url-full" readonly value="https://github.com/jul1n/bloqueur/releases/download/liste/Liste.txt">
+        <button type="button" class="copy js-seul">Copier</button>
       </div>
-      <p>Choisissez votre outil.</p>
-    </div>
+    </article>
+  </div>
+  <p class="quiet" id="fraicheur" aria-live="polite">Chiffres relevés le 24 décembre 2026.</p>
+</section>
 
-    <div class="tabs" role="tablist" aria-label="Outil de blocage">
+  <section id="installer" class="bloc">
+    <h2>Installer</h2>
+    <p class="chapo">Choisissez votre outil, collez l’adresse.</p>
+
+    <div class="tabs js-seul" role="tablist" aria-label="Outil de blocage">
       <button role="tab" id="tab-pihole" aria-controls="panel-pihole" aria-selected="true">Pi-hole</button>
       <button role="tab" id="tab-adguard" aria-controls="panel-adguard" aria-selected="false" tabindex="-1">AdGuard Home</button>
       <button role="tab" id="tab-ublock" aria-controls="panel-ublock" aria-selected="false" tabindex="-1">uBlock Origin</button>
@@ -97,6 +174,7 @@
     </div>
 
     <div class="panel" role="tabpanel" id="panel-pihole" aria-labelledby="tab-pihole">
+      <h3 class="sans-js">Pi-hole</h3>
       <ol>
         <li>Ouvrez l’interface de Pi-hole, menu <strong>Lists</strong> (ou <strong>Adlists</strong>).</li>
         <li>Collez l’adresse de la liste <strong>LaHousse Focus</strong>, puis ajoutez-la. Pour un blocage maximal, collez plutôt celle de la <strong>liste complète</strong>.</li>
@@ -105,7 +183,8 @@
       <p class="quiet">Il faut une version de Pi-hole qui lit le format <code>||domaine^</code> (2023 ou plus récente). La liste complète compte plusieurs millions de domaines : elle demande de la mémoire, préférez Focus sur un modèle ancien.</p>
     </div>
 
-    <div class="panel" role="tabpanel" id="panel-adguard" aria-labelledby="tab-adguard" hidden>
+    <div class="panel" role="tabpanel" id="panel-adguard" aria-labelledby="tab-adguard">
+      <h3 class="sans-js">AdGuard Home</h3>
       <ol>
         <li>Menu <strong>Filtres → Listes de blocage DNS</strong>, puis <strong>Ajouter une liste de blocage → Ajouter une liste personnalisée</strong>.</li>
         <li>Collez l’adresse de la liste <strong>LaHousse Focus</strong> et donnez-lui un nom.</li>
@@ -114,7 +193,8 @@
       <p class="quiet">Réglez l’intervalle de mise à jour des filtres sur 24 heures pour suivre les versions de la nuit.</p>
     </div>
 
-    <div class="panel" role="tabpanel" id="panel-ublock" aria-labelledby="tab-ublock" hidden>
+    <div class="panel" role="tabpanel" id="panel-ublock" aria-labelledby="tab-ublock">
+      <h3 class="sans-js">uBlock Origin</h3>
       <ol>
         <li>Ouvrez le tableau de bord de uBlock Origin, onglet <strong>Listes de filtres</strong>.</li>
         <li>Tout en bas, <strong>Importer…</strong> : collez l’adresse de la <strong>liste Focus</strong>.</li>
@@ -123,9 +203,10 @@
       <p class="quiet">La liste complète est trop lourde pour une extension de navigateur : réservez-la à un bloqueur DNS (Pi-hole, AdGuard Home).</p>
     </div>
 
-    <div class="panel" role="tabpanel" id="panel-hosts" aria-labelledby="tab-hosts" hidden>
+    <div class="panel" role="tabpanel" id="panel-hosts" aria-labelledby="tab-hosts">
+      <h3 class="sans-js">Fichier hosts</h3>
       <ol>
-        <li><button type="button" class="copy" id="hosts-download">Télécharger Focus au format hosts</button> <span id="hosts-status" role="status"></span></li>
+        <li><button type="button" class="copy js-seul" id="hosts-download">Télécharger Focus au format hosts</button><span class="sans-js">Téléchargez <a href="https://raw.githubusercontent.com/jul1n/bloqueur/master/dist/LaHousse-Focus.txt">LaHousse Focus</a> et remplacez chaque <code>||domaine^</code> par <code>0.0.0.0 domaine</code>.</span> <span id="hosts-status" role="status"></span></li>
         <li>Ajoutez son contenu à la fin de votre fichier hosts : <code>/etc/hosts</code> sous Linux et macOS, <code>C:\Windows\System32\drivers\etc\hosts</code> sous Windows (en administrateur).</li>
         <li>Recommencez de temps en temps : un fichier hosts ne se met pas à jour tout seul.</li>
       </ol>
@@ -133,7 +214,7 @@
     </div>
   </section>
 
-  <section class="faq">
+  <section class="faq bloc">
     <div class="faq-grid">
       <div>
         <h3>D’où viennent les domaines ?</h3>
@@ -145,9 +226,13 @@
       </div>
       <div>
         <h3>Et ma vie privée ?</h3>
-        <p>Cette page ne collecte rien. Votre bloqueur télécharge les listes directement sur GitHub ; les requêtes de vos appareils ne quittent pas votre réseau.</p>
+        <p>Cette page ne collecte rien, et le nom que vous essayez reste dans votre navigateur. Elle lit seulement les listes et leurs chiffres sur GitHub. Votre bloqueur fait de même, puis trie chez vous : ni ce site ni GitHub ne voient les requêtes de vos appareils.</p>
       </div>
     </div>
+  </section>
+  <section class="bloc credits">
+    <h2>D’où vient ce que vous voyez</h2>
+    <p>Les règles et les noms sont extraits des listes de ce projet. Les volumes viennent du journal de <code>bloqueur.py</code>, lors d’une génération du 24 décembre 2026 : 98 sources demandées, 94 reçues. Le choix des 16 noms du journal est le nôtre. La liste complète est trop lourde pour être lue ici : la page n’en contient qu’un extrait et le dit quand un nom n’y figure pas. <a href="https://github.com/jul1n/bloqueur/blob/master/config/sources.txt" target="_blank" rel="noopener">Voir toutes les sources ↗</a></p>
   </section>
 </main>
 <footer>
