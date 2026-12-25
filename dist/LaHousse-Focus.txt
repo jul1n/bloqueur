@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-24T05:30:21Z
-! Rules: 4330
+! Updated: 2026-12-25T05:30:11Z
+! Rules: 4333
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2020,6 +2020,7 @@
 ||ads-img-al.xhscdn.com^
 ||ads-img-bak.xhscdn.com^
 ||ads-img.mozilla.org^
+||ads-resources.waze.com^
 ||ads-video-al.xhscdn.com^
 ||ads.adthrive.com^
 ||ads.mozilla.org^
@@ -3990,6 +3991,7 @@
 ||sdk.privacy-center.org^
 ||sdk.pushmessage.samsung.com^
 ||sdk.trackingplan.com^
+||sdk.waze.com^
 ||sdk.woosmap.com^
 ||sdkapi.dsp-api.moloco.com^
 ||sdkconfig.ad.xiaomi.com^
@@ -4211,6 +4213,7 @@
 ||v45.tiktokcdn-eu.com^
 ||v6.xy.fbcdn.net^
 ||vadtlb.adsafeprotected.com^
+||vantage.csw.lenovo.com^
 ||variations.brave.com^
 ||vcf.bing.com^
 ||vfws.amazon-adsystem.com^
