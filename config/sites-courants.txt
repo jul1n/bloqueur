@@ -160,3 +160,11 @@ spotify.com
 tf1.fr
 twitch.tv
 vinted.fr
+
+# --- Services bloqués à tort, relevés le 25 décembre 2026 ---
+20minutes.fr
+adobe.com
+bing.com
+comcast.net
+nytimes.com
+upload.wikimedia.org
