@@ -23,3 +23,13 @@ whatsapp.com
 www.google.com
 www.youtube.com
 youtube.com
+
+# --- Terminaisons nationales : les bloquer couperait tous les sites d'un pays ---
+com.au
+com.br
+com.cn
+com.pl
+com.tr
+edu.np
+net.ar
+net.kg
