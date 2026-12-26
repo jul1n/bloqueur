@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-25T05:30:11Z
-! Rules: 4333
+! Updated: 2026-12-26T05:30:06Z
+! Rules: 4356
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2012,6 +2012,7 @@
 ||adc89cd1-dnsotls-ds.metric.gstatic.com^
 ||ade.googlesyndication.com^
 ||adfcf99d-dnsotls-ds.metric.gstatic.com^
+||adgo.top^
 ||adl.windows.com^
 ||ads-i1.xhscdn.com^
 ||ads-i2.xhscdn.com^
@@ -2148,8 +2149,10 @@
 ||api.windscribe.com^
 ||api.wonderpush.com^
 ||api.woosmap.com^
+||api2.amplitude.com^
 ||api3.siftscience.com^
 ||api6.ipify.org^
+||api64.ipify.org^
 ||apigateway-logging.tesla.com^
 ||apikey.map.qq.com^
 ||aplus.qwen.ai^
@@ -2552,6 +2555,7 @@
 ||capi.connatix.com^
 ||carrefour-eu.flavedo.io^
 ||cas-bridge.xethub.hf.co^
+||catalyst.adgrx.com^
 ||cb19e66d-dnsotls-ds.metric.gstatic.com^
 ||cb2c5b85-dnsotls-ds.metric.gstatic.com^
 ||cb3d2b7b-dnsotls-ds.metric.gstatic.com^
@@ -2747,6 +2751,7 @@
 ||csync.loopme.me^
 ||ct.pinterest.com^
 ||ctrk.klclick.com^
+||customerevents.netflix.com^
 ||d.alicdn.com^
 ||d.applovin.com^
 ||d.applvn.com^
@@ -3236,6 +3241,7 @@
 ||ep2.facebook.com^
 ||epss.alibaba-inc.com^
 ||error-tracking.reddit.com^
+||error.oqee.net^
 ||errors.data.gouv.fr^
 ||eu-central-1-3.telemetry.insights.video.a2z.com^
 ||eu-data.kameleoon.eu^
@@ -3454,6 +3460,7 @@
 ||feedback-pa.clients6.google.com^
 ||feedback-pa.googleapis.com^
 ||fefe0bad-dnsotls-ds.metric.gstatic.com^
+||fern.xboxservices.com^
 ||ff001877-dnsotls-ds.metric.gstatic.com^
 ||ff0a9e32-dnsotls-ds.metric.gstatic.com^
 ||ff0ce0a1-dnsotls-ds.metric.gstatic.com^
@@ -3522,6 +3529,7 @@
 ||gift.cool^
 ||git.chatgpt-team.site^
 ||global.px.quantserve.com^
+||global.telemetry.insights.video.a2z.com^
 ||glotorrents.pw^
 ||go.aefinfo.fr^
 ||go.skimresources.com^
@@ -3570,6 +3578,7 @@
 ||ib.adnxs-simple.com^
 ||ib.adnxs.com^
 ||ic3.events.data.microsoft.com^
+||ichnaea.netflix.com^
 ||id.crwdcntrl.net^
 ||id5-sync.com^
 ||identity.mparticle.com^
@@ -3599,6 +3608,7 @@
 ||ip-info.ff.avast.com^
 ||ipapi.co^
 ||iphone-ld.apple.com^
+||ipv4.icanhazip.com^
 ||ir-sdk.guardease.com^
 ||j4rjghj9.r.us-west-2.awstrack.me^
 ||jadserve.postrelease.com^
@@ -3629,6 +3639,7 @@
 ||lb.mediarithmics.com^
 ||lcdn-locator.apple.com^
 ||lciapi.ninthdecimal.com^
+||lcprd1.samsungcloudsolution.net^
 ||leet-tracker.moe^
 ||lefelixmanga.kazeo.com^
 ||lemonde.fr^
@@ -3657,6 +3668,7 @@
 ||login-ds.dotomi.com^
 ||logincdn.msauth.net^
 ||logs.ads.vungle.com^
+||logs.netflix.com^
 ||logs1186.xiti.com^
 ||logs1238.xiti.com^
 ||logs1412.xiti.com^
@@ -3756,11 +3768,14 @@
 ||ngx-v4.amp-endpoint2.com^
 ||ngx-v6.amp-endpoint2.com^
 ||normandy.cdn.mozilla.net^
+||noticecdn.samsungcloudsolution.com^
 ||notifications-ueeshp-pa.googleapis.com^
 ||notifications.viafoura.co^
 ||npaw1.rtl.fr^
 ||npaw6.rtl.fr^
 ||npaw7.rtl.fr^
+||nrdp.logs.netflix.com^
+||nrdp.push.prod.netflix.com^
 ||ns1.fdn.fr^
 ||nsouciwheres.org^
 ||ntf.terre-solidaire.org^
@@ -3850,6 +3865,7 @@
 ||pong.icloud.com^
 ||post.spmailtechnol.com^
 ||pps.whatsapp.net^
+||preapp.prod.cloud.netflix.com^
 ||prebid-eu.production.adthrive.com^
 ||prebid-server.rubiconproject.com^
 ||prebid.id5-tech.io^
@@ -4010,6 +4026,7 @@
 ||semanticlocation-pa.googleapis.com^
 ||sentry.betaseries.net^
 ||sentry.io^
+||sentry.oqee.net^
 ||sentry.servarr.com^
 ||service.giosg.com^
 ||service.seamlessaccess.org^
@@ -4074,6 +4091,7 @@
 ||stats.beta.gouv.fr^
 ||stats.data.gouv.fr^
 ||stats.g.doubleclick.net^
+||stats.oqee.net^
 ||stats.smartclip.net^
 ||stats.sxp.smartclip.net^
 ||stats2.mesenvies.fr^
@@ -4166,6 +4184,8 @@
 ||ts.eset.com^
 ||tunnel.googlezip.net^
 ||tv.apple.com^
+||tvp-ads-log.samsungads.com^
+||tvx.adgrx.com^
 ||tyrion.viafoura.co^
 ||tzm.protechts.net^
 ||u.tampermonkey.net^
@@ -4183,6 +4203,7 @@
 ||umea.mirror.pkgbuild.com^
 ||umini.shujupie.com^
 ||umlazada.alibaba.com^
+||unagi-eu.amazon.com^
 ||unagi-na.amazon.com^
 ||unagi.amazon.com^
 ||unagi.amazon.de^
@@ -4225,6 +4246,7 @@
 ||w.anybound.vip^
 ||w.usabilla.com^
 ||w3-reporting-nel.reddit.com^
+||w3-reporting.reddit.com^
 ||w6e6129091-gqydqnjwheydcojx.snr.whatsapp.net^
 ||wa.me^
 ||wac-ring-fallback.msedge.net^
@@ -4256,6 +4278,7 @@
 ||woodpecker.uc.cn^
 ||wordonline.nel.measure.office.net^
 ||workspacevideo-pa.clients6.google.com^
+||wpad.home^
 ||wpk-sdkv.effirst.com^
 ||ws.batch.com^
 ||ws.facil-iti.com^
