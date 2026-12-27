@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-26T05:30:06Z
-! Rules: 4356
+! Updated: 2026-12-27T05:30:06Z
+! Rules: 4379
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -1991,6 +1991,7 @@
 ||acctcdn.msauth.net^
 ||acctcdnmsftuswe2.azureedge.net^
 ||acdc-direct.office.com^
+||acr-eu-prd.samsungcloud.tv^
 ||acs-m.lazada.sg^
 ||acs.m.taobao.com^
 ||activity.windows.com^
@@ -2079,6 +2080,7 @@
 ||amdc.m.taobao.com^
 ||amplify.outbrain.com^
 ||amprtc.media.net^
+||analytics.apis.mcafee.com^
 ||analytics.avcdn.net^
 ||analytics.bienici.com^
 ||analytics.infomaniak.com^
@@ -2109,6 +2111,7 @@
 ||api.ad.intl.xiaomi.com^
 ||api.altmetric.com^
 ||api.axept.io^
+||api.bidmachine.io^
 ||api.config-security.com^
 ||api.consentframework.com^
 ||api.custobar.com^
@@ -2210,6 +2213,7 @@
 ||authbe.sec.intl.miui.com^
 ||avisageng-colis-webexternal.pickup-services.com^
 ||avxhm.is^
+||awa-eucn1-3.advanced-web-analytics.com^
 ||aws-gate.licelus.com^
 ||az416426.vo.msecnd.net^
 ||b-graph-fallback.facebook.com^
@@ -3440,6 +3444,7 @@
 ||fcb86e63-dnsotls-ds.metric.gstatic.com^
 ||fcca8a65-dnsotls-ds.metric.gstatic.com^
 ||fd.api.iris.microsoft.com^
+||fd.cleantalk.org^
 ||fd0c2d87-dnsotls-ds.metric.gstatic.com^
 ||fd19d593-dnsotls-ds.metric.gstatic.com^
 ||fd334d12bd404edeae7041a4eb20ce98.fp.measure.office.com^
@@ -3661,6 +3666,7 @@
 ||locationhistory-pa.googleapis.com^
 ||locationhistoryaggregates-pa.googleapis.com^
 ||locationhistoryplacedetails-pa.googleapis.com^
+||log-config.samsungacr.com^
 ||log32-normal-no1a.tiktokv.eu^
 ||logger.adthrive.com^
 ||logger.vwonehub.io^
@@ -3804,6 +3810,7 @@
 ||odr.mookie1.com^
 ||oec16-normal-no1a.tiktokv.eu^
 ||oec32-normal-no1a.tiktokv.eu^
+||oempprd.samsungcloudsolution.com^
 ||ofa-sub.osp.opera.software^
 ||officehub.nel.measure.office.net^
 ||ogads-pa.clients6.google.com^
@@ -3817,6 +3824,7 @@
 ||openmaptiles.data.gouv.fr^
 ||optimizationguide-pa.googleapis.com^
 ||origin.amazon-ads-attestation.com^
+||osb-apps-v2.samsungqbe.com^
 ||ossgw.alicdn.com^
 ||otelrules.svc.static.microsoft^
 ||oth.str.mdt.qq.com^
@@ -3880,10 +3888,12 @@
 ||privacy.trustcommander.net^
 ||probe.icloud.com^
 ||prod-foxkit.kts.fox^
+||prod-mediate-events.applovin.com^
 ||prod.fennec.atp.fox^
 ||prod.ingestion-edge.prod.dataservices.mozgcp.net^
 ||prod.ohttp-gateway.prod.webservices.mozgcp.net^
 ||prod.pyxis.atp.fox^
+||prod.tahoe-analytics.publishers.advertising.a2z.com^
 ||prodregistryv2.org^
 ||promotional.storage.infomaniak.com^
 ||promotional.storage5.infomaniak.com^
@@ -3949,6 +3959,7 @@
 ||resolver.confidence.dev^
 ||ressource.gdpr-banner.awsmpsa.com^
 ||rest.locuslabs.com^
+||reverselookup.quicksetcloud.com^
 ||rewards.bing.com^
 ||rhxwdlaeydtfu.space^
 ||rm-script.dotmetrics.net^
@@ -3960,6 +3971,7 @@
 ||rs-static.doctolib.com^
 ||rt.applovin.com^
 ||rt.applvn.com^
+||rtb-config.samsungads.com^
 ||rtb-csync.smartadserver.com^
 ||rtb.openx.net^
 ||rtl-proxy.adtech.rtl.fr^
@@ -4028,6 +4040,8 @@
 ||sentry.io^
 ||sentry.oqee.net^
 ||sentry.servarr.com^
+||servedbyadbutler.com^
+||server.events.data.microsoft.com^
 ||service.giosg.com^
 ||service.seamlessaccess.org^
 ||services.fandom.com^
@@ -4134,6 +4148,7 @@
 ||teams.events.data.microsoft.com^
 ||teams.nel.measure.office.net^
 ||telem-edge.smartscreen.microsoft.com^
+||telemetry.api.swiftkey.com^
 ||telemetry.astro.build^
 ||telemetry.eu-paris-1.oci.oraclecloud.com^
 ||telemetry.eu-paris-1.oraclecloud.com^
@@ -4175,6 +4190,8 @@
 ||tracking.miui.com^
 ||tractebel-engie.com^
 ||trade-acs.m.taobao.com^
+||traffic-nts-ip-assoc.xy.fbcdn.net^
+||traffic-nts-ip-assoc.xz.fbcdn.net^
 ||transcend-cdn.com^
 ||trc-events.taboola.com^
 ||trc.taboola.com^
@@ -4185,6 +4202,7 @@
 ||tunnel.googlezip.net^
 ||tv.apple.com^
 ||tvp-ads-log.samsungads.com^
+||tvpndynamiclogopeu.samsungcloud.tv^
 ||tvx.adgrx.com^
 ||tyrion.viafoura.co^
 ||tzm.protechts.net^
@@ -4228,6 +4246,7 @@
 ||v.tampermonkey.net^
 ||v.whatsapp.net^
 ||v0eikkqi7f.kameleoon.eu^
+||v10.events.data.microsoft.com^
 ||v2.d41.co^
 ||v20.events.data.microsoft.com^
 ||v4.xz.fbcdn.net^
@@ -4302,6 +4321,7 @@
 ||www.brevo.com^
 ||www.btd-zaz.tq-tungsten.com^
 ||www.bugherd.com^
+||www.casinosbarriere.com^
 ||www.clarity.ms^
 ||www.cocorico.store^
 ||www.cookimix.shop^
@@ -4335,6 +4355,9 @@
 ||www.zeropartyforms.com^
 ||wzzn.vie-publique.fr^
 ||x.bidswitch.net^
+||x.blueduckredapple.com^
+||x.everestop.io^
+||x.thecatmachine.com^
 ||x6tm4.mjt.lu^
 ||xgapromomanager-pa.googleapis.com^
 ||xlmhzcnqtnqqr.site^
