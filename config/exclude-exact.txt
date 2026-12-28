@@ -3,6 +3,7 @@
 # de pub/tracking (ex: s.youtube.com, events.data.microsoft.com) bloqués.
 amazon.com
 apple.com
+bing.com
 deezer.com
 facebook.be
 facebook.com
@@ -17,9 +18,11 @@ live.com
 live.fr
 m.youtube.com
 microsoft.com
+r.bing.com
 tiktok.com
 twitter.com
 whatsapp.com
+www.bing.com
 www.google.com
 www.youtube.com
 youtube.com
