@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-28T05:30:04Z
-! Rules: 4426
+! Updated: 2026-12-28T13:32:05Z
+! Rules: 4428
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -2422,7 +2422,6 @@
 ||bid-openpath.ttdcdn.org^
 ||bid.g.doubleclick.net^
 ||bidder.criteo.com^
-||bing.com^
 ||bounce.neocity.fr^
 ||browser-intake-datadoghq.com^
 ||browser-intake-datadoghq.eu^
@@ -2602,6 +2601,7 @@
 ||cdn-lfs-us-1.hf.co^
 ||cdn-prod.securiti.ai^
 ||cdn-settings.segment.com^
+||cdn-stv.adgrx.com^
 ||cdn-v4.amp-endpoint2.com^
 ||cdn-v4.amp-endpoint3.com^
 ||cdn-v6.amp-endpoint2.com^
@@ -3442,6 +3442,7 @@
 ||fadbde28-dnsotls-ds.metric.gstatic.com^
 ||fae3c968-dnsotls-ds.metric.gstatic.com^
 ||family.dns.mullvad.net^
+||farm.easyearth.biz^
 ||fast.a.klaviyo.com^
 ||fastlane.rubiconproject.com^
 ||fastly.mirror.pkgbuild.com^
@@ -3516,6 +3517,7 @@
 ||fls-eu.amazon.de^
 ||fls-eu.amazon.fr^
 ||fls-na.amazon.com^
+||fog.awarehill.mobi^
 ||font-public.canva.com^
 ||fonts.bunny.net^
 ||footprints-pa.googleapis.com^
@@ -3661,6 +3663,7 @@
 ||js.hubspot.com^
 ||js.intercomcdn.com^
 ||js.zi-scripts.com^
+||jump.modestrabbit.com^
 ||jupiter.intl.sys.miui.com^
 ||kalzyyfjnczfi.online^
 ||krk2.kargo.com^
@@ -3876,6 +3879,7 @@
 ||pa.firefox.com^
 ||pagead2.googlesyndication.com^
 ||pages-fast.m.taobao.com^
+||papa.daffodilspruce.mobi^
 ||partiality.itunes.apple.com^
 ||partners.tradeinn.com^
 ||partners.tremorhub.com^
@@ -3963,7 +3967,6 @@
 ||qmpdwkf.pa-cd.com^
 ||quota.browser-intake-us5-datadoghq.com^
 ||qvdt3feo.com^
-||r.bing.com^
 ||r.casalemedia.com^
 ||r.crm2.marc-orian.com^
 ||r.idfm.screeb.app^
@@ -4362,7 +4365,6 @@
 ||www.anil.org^
 ||www.asadcdn.com^
 ||www.augure.com^
-||www.bing.com^
 ||www.brevo.com^
 ||www.btd-zaz.tq-tungsten.com^
 ||www.bugherd.com^
