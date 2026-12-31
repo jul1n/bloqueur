@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2026-12-29T05:30:05Z
-! Rules: 4489
+! Updated: 2026-12-31T05:30:05Z
+! Rules: 4547
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -36,6 +36,7 @@
 ||020dff7f-dnsotls-ds.metric.gstatic.com^
 ||02180dfb-dnsotls-ds.metric.gstatic.com^
 ||02259909-dnsotls-ds.metric.gstatic.com^
+||0229234f4f4b8bec8011a8a86a95992b.safeframe.googlesyndication.com^
 ||02431816-dnsotls-ds.metric.gstatic.com^
 ||026ae882-dnsotls-ds.metric.gstatic.com^
 ||027b24f0-dnsotls-ds.metric.gstatic.com^
@@ -102,6 +103,7 @@
 ||07aa36ab-dnsotls-ds.metric.gstatic.com^
 ||07af73eb-dnsotls-ds.metric.gstatic.com^
 ||07d605bc-dnsotls-ds.metric.gstatic.com^
+||07f989c5f4ec0fe94b30c72cff1ffe80.safeframe.googlesyndication.com^
 ||08105955-dnsotls-ds.metric.gstatic.com^
 ||0828792f-dnsotls-ds.metric.gstatic.com^
 ||082db8f7-dnsotls-ds.metric.gstatic.com^
@@ -786,6 +788,7 @@
 ||455fb5be-dnsotls-ds.metric.gstatic.com^
 ||4569ce8e-dnsotls-ds.metric.gstatic.com^
 ||4572e1a8-dnsotls-ds.metric.gstatic.com^
+||457b983f283568de857b9c6f29caf3cdecc6fa326fd82e642751cbbdeaacc38.us-east-1.prod.service.minerva.devices.a2z.com^
 ||45b569ae3e8a4bfa9aaebd8c6ac7e640.fp.measure.office.com^
 ||45dfb1b8-dnsotls-ds.metric.gstatic.com^
 ||45e4e47a12a74b4a9c40f5ef523ef559.fp.measure.office.com^
@@ -810,6 +813,7 @@
 ||470b634b-dnsotls-ds.metric.gstatic.com^
 ||470d058b-dnsotls-ds.metric.gstatic.com^
 ||471e30dc-dnsotls-ds.metric.gstatic.com^
+||472b56e559794114e84873a95626f221.safeframe.googlesyndication.com^
 ||477b47cb7cf1.w.hcaptcha.com^
 ||478bf521-dnsotls-ds.metric.gstatic.com^
 ||47b0edda-dnsotls-ds.metric.gstatic.com^
@@ -1894,6 +1898,7 @@
 ||a5a71905-dnsotls-ds.metric.gstatic.com^
 ||a5dd8de7-dnsotls-ds.metric.gstatic.com^
 ||a5fc83a1-dnsotls-ds.metric.gstatic.com^
+||a6.pinterest.com^
 ||a60d072a-dnsotls-ds.metric.gstatic.com^
 ||a6121785-dnsotls-ds.metric.gstatic.com^
 ||a61e33dd-dnsotls-ds.metric.gstatic.com^
@@ -2035,6 +2040,7 @@
 ||ads-resources.waze.com^
 ||ads-video-al.xhscdn.com^
 ||ads.adthrive.com^
+||ads.inmobi.com^
 ||ads.mozilla.org^
 ||ads.pubmatic.com^
 ||ads.rapt-i-i-1.net^
@@ -2042,10 +2048,12 @@
 ||ads.samba.tv^
 ||ads.stickyadstv.com^
 ||ads.themoneytizer.com^
+||ads.yieldmo.com^
 ||adsdk.bing.net^
 ||adserver-part-794439753.us-east-1.elb.amazonaws.com^
 ||adv.sec.intl.miui.com^
 ||advertisement.bienici.com^
+||adx.ads.vungle.com^
 ||ae.mmstat.com^
 ||ae01.alicdn.com^
 ||ae05ff7b-dnsotls-ds.metric.gstatic.com^
@@ -2062,6 +2070,7 @@
 ||aes.eu-south.ono.axp.amazon-adsystem.com^
 ||aes.us-east.ono.axp.amazon-adsystem.com^
 ||aeventlog.beacon.qq.com^
+||af-south-1.alb.pulse.perfmetrics.netflix.com^
 ||af052558-dnsotls-ds.metric.gstatic.com^
 ||af18e7bd-dnsotls-ds.metric.gstatic.com^
 ||af274220-dnsotls-ds.metric.gstatic.com^
@@ -2093,6 +2102,7 @@
 ||amprtc.media.net^
 ||ams.creativecdn.com^
 ||analytics-ipv6.tiktokw.us^
+||analytics-tcp.mintegral.net^
 ||analytics.apis.mcafee.com^
 ||analytics.avcdn.net^
 ||analytics.bienici.com^
@@ -2107,6 +2117,10 @@
 ||analytics.webanalytics.op.europa.eu^
 ||android-context-data.googleapis.com^
 ||andtab090308.triggers-v1.prod.mobile.weblab.a2z.com^
+||ap-northeast-1.alb.pulse.perfmetrics.netflix.com^
+||ap-northeast-3.alb.pulse.perfmetrics.netflix.com^
+||ap-southeast-2.alb.pulse.perfmetrics.netflix.com^
+||ap-southeast-7.alb.pulse.perfmetrics.netflix.com^
 ||api-2-0.spot.im^
 ||api-analytics-de.zepp.com^
 ||api-glb-aeus2a.smoot.apple.com^
@@ -2121,6 +2135,7 @@
 ||api-sdk.datadome.co^
 ||api-spotlight-aeus2a.smoot.apple.com^
 ||api-spotlight-aeus2b.smoot.apple.com^
+||api-v4.prod.first-id.fr^
 ||api.4d3ef152ce61db27df6399036f565f9afdc6bd20.com^
 ||api.aadrm.com^
 ||api.ad.intl.xiaomi.com^
@@ -2149,6 +2164,7 @@
 ||api.permutive.app^
 ||api.poool.fr^
 ||api.privacy-center.org^
+||api.pubnative.net^
 ||api.rlcdn.com^
 ||api.sec.intl.miui.com^
 ||api.segment.io^
@@ -2352,6 +2368,7 @@
 ||ba8a2186-3ada-4f51-a741-9480ffa50603-netseer-ipaddr-assoc.xz.fbcdn.net^
 ||bad6754e-dnsotls-ds.metric.gstatic.com^
 ||baf94995607b.w.hcaptcha.com^
+||bar.alertpearl.com^
 ||base.dns.mullvad.net^
 ||bat.bing.com^
 ||bat.bing.net^
@@ -2432,6 +2449,7 @@
 ||bf96313tpg.bf.dynatrace.com^
 ||bf99170igp.bf.dynatrace.com^
 ||bfe2ce82-dnsotls-ds.metric.gstatic.com^
+||bh.contextweb.com^
 ||bid-openpath.ttdcdn.org^
 ||bid.g.doubleclick.net^
 ||bidder.criteo.com^
@@ -2443,6 +2461,7 @@
 ||browser.events.data.msn.com^
 ||browser.pipe.aria.microsoft.com^
 ||browser.sentry-cdn.com^
+||bt.fraud0.com^
 ||btloader.com^
 ||bundler-velo.parastorage.com^
 ||bzr.openai.com^
@@ -2654,6 +2673,7 @@
 ||cdn.optimizely.com^
 ||cdn.pendo.io^
 ||cdn.permutive.app^
+||cdn.plato.immo^
 ||cdn.prod.metrics.imdb.a2z.com^
 ||cdn.rebuyengine.com^
 ||cdn.snigelweb.com^
@@ -2662,6 +2682,7 @@
 ||cdn.tinypass.com^
 ||cdn.viafoura.net^
 ||cdn.ynuf.aliapp.org^
+||cdn2.inner-active.mobi^
 ||cdnactor.myfeelback.com^
 ||ce1aa873-dnsotls-ds.metric.gstatic.com^
 ||ce22d5c6-dnsotls-ds.metric.gstatic.com^
@@ -2699,6 +2720,7 @@
 ||channel-acs.m.taobao.com^
 ||chat-e2ee-mini.facebook.com^
 ||check.ddos-guard.net^
+||check.rayjump.com^
 ||checkip.amazonaws.com^
 ||chickadee.smoot.apple.com^
 ||chifsr.lenovomm.com^
@@ -2752,6 +2774,7 @@
 ||config2.mparticle.com^
 ||configs.knotch.com^
 ||configsvr.msf.3g.qq.com^
+||configure.rayjump.com^
 ||connect.ekomi.de^
 ||connect.facebook.net^
 ||connect.nosto.com^
@@ -2768,6 +2791,7 @@
 ||content.connexion.mabanque.bnpparibas^
 ||content.ray.techspecs.io^
 ||content.sheerid.com^
+||contextual.media.net^
 ||continuum.dds.microsoft.com^
 ||cookie-cdn.cookiepro.com^
 ||cookie-matching.mediarithmics.com^
@@ -2820,6 +2844,7 @@
 ||d1e40609a6ee4c938b52b844508b6447.fp.measure.office.com^
 ||d1efbee8-dnsotls-ds.metric.gstatic.com^
 ||d1jvc9b8z3vcjs.cloudfront.net^
+||d1tru86qrby720.cloudfront.net^
 ||d20b8c22-dnsotls-ds.metric.gstatic.com^
 ||d21c1b52-dnsotls-ds.metric.gstatic.com^
 ||d236a1d4-dnsotls-ds.metric.gstatic.com^
@@ -2841,6 +2866,7 @@
 ||d32b4355-dnsotls-ds.metric.gstatic.com^
 ||d3305eb7-dnsotls-ds.metric.gstatic.com^
 ||d3349b9042bc418681faa71252703d01.fp.measure.office.com^
+||d365c1bb476c512196aa5255fd1268bf.safeframe.googlesyndication.com^
 ||d368a12c-dnsotls-ds.metric.gstatic.com^
 ||d39a51b8-dnsotls-ds.metric.gstatic.com^
 ||d39bc133-ae7f-4b4a-a068-93f989d08a16-netseer-ipaddr-assoc.xy.fbcdn.net^
@@ -2899,6 +2925,7 @@
 ||d810065c-dnsotls-ds.metric.gstatic.com^
 ||d8184a80-dnsotls-ds.metric.gstatic.com^
 ||d84bcd46-dnsotls-ds.metric.gstatic.com^
+||d860c5d626a07093bf4556793a345518.safeframe.googlesyndication.com^
 ||d86d23ab-dnsotls-ds.metric.gstatic.com^
 ||d896d749-dnsotls-ds.metric.gstatic.com^
 ||d8d5e2a02eb2892bad48e521854afffa27ce0fdca3d953d4629edf006262691.us-east-1.prod.service.minerva.devices.a2z.com^
@@ -3293,11 +3320,13 @@
 ||errors.data.gouv.fr^
 ||errors.stripe.com^
 ||eu-central-1-3.telemetry.insights.video.a2z.com^
+||eu-central-1.alb.pulse.perfmetrics.netflix.com^
 ||eu-data.kameleoon.eu^
 ||eu-data.kameleoon.io^
 ||eu-eb2.3lift.com^
 ||eu-mobile.events.data.microsoft.com^
 ||eu-office.events.data.microsoft.com^
+||eu-south-2.alb.pulse.perfmetrics.netflix.com^
 ||eu-sync.richaudience.com^
 ||eu-teams.events.data.microsoft.com^
 ||eu-us-apac-cdn.consentmanager.net^
@@ -3307,9 +3336,11 @@
 ||eu-v10c.events.data.microsoft.com^
 ||eu-v20.events.endpoint.security.microsoft.com^
 ||eu-west-1.ads.digital.disneyadvertising.com^
+||eu-west-1.alb.pulse.perfmetrics.netflix.com^
 ||eu-west-2-1.telemetry.insights.video.a2z.com^
 ||eu-west-2-2.telemetry.insights.video.a2z.com^
 ||eu-west-2-3.telemetry.insights.video.a2z.com^
+||eu-west-2.alb.pulse.perfmetrics.netflix.com^
 ||eu.adventori.com^
 ||eu.pftk.temu.com^
 ||eu.spgo.io^
@@ -3468,6 +3499,7 @@
 ||family.dns.mullvad.net^
 ||farm.easyearth.biz^
 ||fast.a.klaviyo.com^
+||fast.nexx360.io^
 ||fastlane.rubiconproject.com^
 ||fastly.mirror.pkgbuild.com^
 ||fb18638c-dnsotls-ds.metric.gstatic.com^
@@ -3585,6 +3617,7 @@
 ||git.chatgpt-team.site^
 ||global.px.quantserve.com^
 ||global.telemetry.insights.video.a2z.com^
+||global.wetfs.insights.video.a2z.com^
 ||glotorrents.pw^
 ||go.aefinfo.fr^
 ||go.skimresources.com^
@@ -3637,6 +3670,7 @@
 ||ib.adnxs-simple.com^
 ||ib.adnxs.com^
 ||ic3.events.data.microsoft.com^
+||ice.360yield.com^
 ||ichnaea.netflix.com^
 ||id.crwdcntrl.net^
 ||id5-sync.com^
@@ -3671,6 +3705,7 @@
 ||ipv4.cws.conviva.com^
 ||ipv4.icanhazip.com^
 ||ipv6.cws.conviva.com^
+||ipv6.unagi-na.amazon.com^
 ||ir-sdk.guardease.com^
 ||j4rjghj9.r.us-west-2.awstrack.me^
 ||jadserve.postrelease.com^
@@ -3704,6 +3739,7 @@
 ||lamssettings-pa.googleapis.com^
 ||launcher.spot.im^
 ||launchpad-wrapper.privacymanager.io^
+||lazy.rayjump.com^
 ||lb.mediarithmics.com^
 ||lcdn-locator.apple.com^
 ||lciapi.ninthdecimal.com^
@@ -3831,13 +3867,16 @@
 ||mshopandroidphone.triggers-v1.prod.mobile.weblab.a2z.com^
 ||mssdk16-normal-no1a.tiktokv.eu^
 ||mssdk16-normal-useastred.tiktokv.eu^
+||mug.criteo.com^
 ||mum.alibabachengdun.com^
 ||mw1.gstatic.com^
+||mx-central-1.alb.pulse.perfmetrics.netflix.com^
 ||mybbc-analytics.files.bbci.co.uk^
 ||n14.fpconfig.net^
 ||na01.safelinks.protection.outlook.com^
 ||nativesdks.mparticle.com^
 ||nel.heroku.com^
+||net.rayjump.com^
 ||network-eu-a.bazaarvoice.com^
 ||news.iadsdk.apple.com^
 ||news.tracking.laredoute.fr^
@@ -3845,6 +3884,7 @@
 ||nexus-websocket-a.intercom.io^
 ||ngx-v4.amp-endpoint2.com^
 ||ngx-v6.amp-endpoint2.com^
+||node1-rtb.gravite.net^
 ||normandy.cdn.mozilla.net^
 ||noticecdn.samsungcloudsolution.com^
 ||notifications-ueeshp-pa.googleapis.com^
@@ -3949,6 +3989,7 @@
 ||play-apps-features.googleusercontent.com^
 ||policy.app.cookieinformation.com^
 ||policy.jd.com^
+||policy.rayjump.com^
 ||poll.gras.samsungdm.com^
 ||pong.icloud.com^
 ||post.spmailtechnol.com^
@@ -3974,6 +4015,7 @@
 ||prod.ohttp-gateway.prod.webservices.mozgcp.net^
 ||prod.pyxis.atp.fox^
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^
+||prod.us-east-1.sonar.prime-video.amazon.dev^
 ||prodregistryv2.org^
 ||promotional.storage.infomaniak.com^
 ||promotional.storage5.infomaniak.com^
@@ -3981,6 +4023,7 @@
 ||protection-toolbar.urban-vpn.com^
 ||proxy.safebrowsing.apple^
 ||ps.azurewaf.microsoft.com^
+||ps.eyeota.net^
 ||ptllmjf.pa-cd.com^
 ||ptqrwzp.pa-cd.com^
 ||pub-admin-elections.foxnews.com^
@@ -4033,6 +4076,7 @@
 ||remote-data.asnapieu.com^
 ||remote-data.urbanairship.com^
 ||report.appmetrica.yandex.net^
+||reporting.aatkit.com^
 ||repository.su^
 ||reqhfg-cdn-settings.appsflyersdk.com^
 ||reqhfg-launches.appsflyersdk.com^
@@ -4070,6 +4114,7 @@
 ||s.gravatar.com^
 ||s.infogram.com^
 ||s.ns1p.net^
+||s.seedtag.com^
 ||s.update.adsrvr.org^
 ||s.xlgmedia.com^
 ||s.youtube.com^
@@ -4078,6 +4123,7 @@
 ||s1.2mdn.net^
 ||s2s.adjust.com^
 ||s3.map.gtimg.com^
+||sa-east-1.alb.pulse.perfmetrics.netflix.com^
 ||saintlytones.com^
 ||sb.scorecardresearch.com^
 ||sc-static.net^
@@ -4106,6 +4152,7 @@
 ||sdk.waze.com^
 ||sdk.woosmap.com^
 ||sdkapi.dsp-api.moloco.com^
+||sdkc.vervegroupinc.net^
 ||sdkconfig.ad.xiaomi.com^
 ||sdkconfig.tlivedns.com^
 ||sdkopmetrics-eu.dsp-api.moloco.com^
@@ -4136,6 +4183,7 @@
 ||settings-win.data.microsoft.com^
 ||shepherd.avcdn.net^
 ||sibautomation.com^
+||simage2.pubmatic.com^
 ||simage4.pubmatic.com^
 ||singlelogin.re^
 ||site-assets.fontawesome.com^
@@ -4165,6 +4213,7 @@
 ||ss.qwen.ai^
 ||ss.tailopez.com^
 ||ssb-global.smartadserver.com^
+||ssc-cms.33across.com^
 ||ssl.google-analytics.com^
 ||sslwidget.criteo.com^
 ||ssum-sec.casalemedia.com^
@@ -4204,6 +4253,7 @@
 ||stats.smartclip.net^
 ||stats.sxp.smartclip.net^
 ||stats2.mesenvies.fr^
+||statsigapi.net^
 ||statsndm.info.ameli.fr^
 ||status.myanonamouse.net^
 ||stormgate.production.raptive.com^
@@ -4217,6 +4267,9 @@
 ||sync-t1.taboola.com^
 ||sync-tm.everesttech.net^
 ||sync.1rx.io^
+||sync.crwdcntrl.net^
+||sync.go.sonobi.com^
+||sync.inmobi.com^
 ||sync.outbrain.com^
 ||sync.rfp.fout.jp^
 ||sync.smartadserver.com^
@@ -4335,9 +4388,13 @@
 ||upload.fp.measure.office.com^
 ||upload2.fp.measure.office.com^
 ||ups.analytics.yahoo.com^
+||us-east-1.alb.pulse.perfmetrics.netflix.com^
+||us-east-2.alb.pulse.perfmetrics.netflix.com^
 ||us-east-sync.richaudience.com^
 ||us-east-wum.alibaba.com^
+||us-east.ads.audio.thisisdax.com^
 ||us-u.openx.net^
+||us-west-2.alb.pulse.perfmetrics.netflix.com^
 ||us.ynuf.aliapp.org^
 ||usage-ping.brave.com^
 ||user-sync.alkimi-onboarding.com^
@@ -4452,6 +4509,7 @@
 ||www.scoop.it^
 ||www.srmdata-eur.com^
 ||www.subtitledb.org^
+||www.termsfeed.com^
 ||www.ts.today^
 ||www.tvaddons.co^
 ||www.ultimedia.com^
