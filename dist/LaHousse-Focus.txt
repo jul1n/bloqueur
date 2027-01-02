@@ -2,8 +2,8 @@
 ! Description: Regles DNS cumulatives des domaines bloques sur AdGuard Home (90j, tous clients, hors liste verte)
 ! Homepage: https://github.com/jul1n/bloqueur
 ! Format: AdGuard DNS
-! Updated: 2027-01-01T05:30:05Z
-! Rules: 4551
+! Updated: 2027-01-02T05:30:06Z
+! Rules: 4560
 ||0.datadog.pool.ntp.org^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xy.fbcdn.net^
 ||00128a98-0013-48cd-9939-dcb3c7c165e4-netseer-ipaddr-assoc.xz.fbcdn.net^
@@ -322,6 +322,7 @@
 ||1b2778f5-dnsotls-ds.metric.gstatic.com^
 ||1b3a8ce6-dnsotls-ds.metric.gstatic.com^
 ||1b721b64-dnsotls-ds.metric.gstatic.com^
+||1ba31f7dd9920325dbfc0f8e8ac62f71.safeframe.googlesyndication.com^
 ||1bf0ba6c-dnsotls-ds.metric.gstatic.com^
 ||1bfd6fb7-dnsotls-ds.metric.gstatic.com^
 ||1c434076-71d2-4b0d-993c-d9256cea71f9-netseer-ipaddr-assoc.xy.fbcdn.net^
@@ -2284,6 +2285,7 @@
 ||b2a8cb3c-dnsotls-ds.metric.gstatic.com^
 ||b2ace81a-dnsotls-ds.metric.gstatic.com^
 ||b2b.baidu.com^
+||b2d2ea9f380dcd51c7e49bfef85cd3f8.safeframe.googlesyndication.com^
 ||b2e01ba3-dnsotls-ds.metric.gstatic.com^
 ||b316152b-dnsotls-ds.metric.gstatic.com^
 ||b32b3a51-dnsotls-ds.metric.gstatic.com^
@@ -2741,6 +2743,7 @@
 ||client-upload.cn-shanghai.log.aliyuncs.com^
 ||client.aps.amazon-adsystem.com^
 ||client.crisp.im^
+||client.rum.us-east-1.amazonaws.com^
 ||clients.config.office.net^
 ||clientservices.googleapis.com^
 ||clienttracing-pa.googleapis.com^
@@ -2845,6 +2848,7 @@
 ||d1e40609a6ee4c938b52b844508b6447.fp.measure.office.com^
 ||d1efbee8-dnsotls-ds.metric.gstatic.com^
 ||d1jvc9b8z3vcjs.cloudfront.net^
+||d1t40axu4ik42k.cloudfront.net^
 ||d1tru86qrby720.cloudfront.net^
 ||d20b8c22-dnsotls-ds.metric.gstatic.com^
 ||d21c1b52-dnsotls-ds.metric.gstatic.com^
@@ -2957,6 +2961,7 @@
 ||daef1001-dnsotls-ds.metric.gstatic.com^
 ||daf78f6c-dnsotls-ds.metric.gstatic.com^
 ||daffd53c-dnsotls-ds.metric.gstatic.com^
+||dash.betterbrass.mobi^
 ||data-edge.smartscreen.microsoft.com^
 ||data.culture.gouv.fr^
 ||data.flurry.com^
@@ -3368,6 +3373,7 @@
 ||experiments.apple.com^
 ||extsentry.tesla.com^
 ||eye.sbc47.com^
+||eyemagazine.advertserve.com^
 ||f032b52a-dnsotls-ds.metric.gstatic.com^
 ||f04ea2cf8212445782350fc2a76dbd91.fp.measure.office.com^
 ||f0620376-5f17-4c60-985c-cffcd1403456-netseer-ipaddr-assoc.xy.fbcdn.net^
@@ -4125,6 +4131,7 @@
 ||s1.2mdn.net^
 ||s2s.adjust.com^
 ||s3.map.gtimg.com^
+||s7.addthis.com^
 ||sa-east-1.alb.pulse.perfmetrics.netflix.com^
 ||saintlytones.com^
 ||sb.scorecardresearch.com^
@@ -4140,6 +4147,7 @@
 ||scripts.opti-digital.com^
 ||sdk-04.moengage.com^
 ||sdk-config.kameleoon.eu^
+||sdk-events.inner-active.mobi^
 ||sdk-services.uds.lenovo.com^
 ||sdk.fitle.com^
 ||sdk.fra-02.braze.eu^
@@ -4464,6 +4472,7 @@
 ||workspacevideo-pa.clients6.google.com^
 ||wpad.home^
 ||wpk-sdkv.effirst.com^
+||ws-na.amazon-adsystem.com^
 ||ws.batch.com^
 ||ws.facil-iti.com^
 ||wsmetrics.batch.com^
